@@ -31439,6 +31439,30 @@
   language  = {en}
 }
 
+@ARTICLE{Magdy_Kamal2024-yq,
+  title        = {An analogical {JV} case study on {NUMMI}},
+  author       = {Magdy Kamal, Andrew},
+  journaltitle = {Preprints},
+  date         = {2024},
+  doi          = {10.20944/preprints202404.1043.v1},
+  abstract     = {NUMMI was one of the most analyzed case studies in terms of
+                  joint ventures, management dysfunction, and international
+                  globalization. NUMMI is an acronym for New United Motor
+                  Manufacturing, Inc. This manufacturer was a joint venture
+                  between automotive US titan GM and Toyota of Japan. GM wanted
+                  to further monetize its Fremont factory, but also had limited
+                  opportunities during a US economical recession. Toyota wanted
+                  to expand manufacturing operations in the US for the very
+                  first time, creating an intriguing collaborative partnership
+                  between the two. However, various problems lead to dysfunction
+                  through cultural, organizational, or managerial differences.
+                  This case study is analyzed through its historical analogical
+                  scope, ultimately leading to hypothesizing remediation through
+                  an ethical data-driven and total quality management (TQM)
+                  approach.},
+  url          = {http://dx.doi.org/10.20944/preprints202404.1043.v1}
+}
+
 @REPORT{Clarke1996-vq,
   type        = {techreport},
   title       = {Skills and the Construction Process: A Comparative Study of
