@@ -30516,6 +30516,18 @@
   keywords     = {RLW-3;EoC-Further}
 }
 
+@BOOK{Mokyr2019-dz,
+  title     = {The British industrial revolution},
+  author    = {Mokyr, Joel},
+  publisher = {Routledge},
+  location  = {London, England},
+  edition   = {2},
+  date      = {2019-06-13},
+  pagetotal = {368},
+  isbn      = {9780429974199},
+  language  = {en}
+}
+
 @ARTICLE{Buitelaar2026-dh,
   title        = {Adult attention deficit-hyperactivity disorder},
   author       = {Buitelaar, Jan K and Newcorn, Jeffrey H},
