@@ -32837,6 +32837,29 @@
   keywords  = {RWL-7;\_BibTex to MD Git;EoC-Further;RNIB;ePub;git-lit}
 }
 
+@BOOK{Mokyr2005-ae,
+  title     = {The gifts of Athena},
+  author    = {Mokyr, Joel},
+  publisher = {Princeton University Press},
+  location  = {Princeton, NJ},
+  date      = {2005-01-01},
+  pagetotal = {384},
+  doi       = {10.1515/9781400829439},
+  isbn      = {9781400829439},
+  abstract  = {A wheelchair alarm system includes a frame adapted to be mounted
+               beneath the wheelchair seat, an electrically operated alarm
+               securely attached to the frame, a first switch securely attached
+               to the frame and adapted to be maintained in contact with the
+               wheelchair seat, and second and third switches securely attached
+               to the frame and adapted to be positioned in the path of movement
+               of the wheelchair brake assemblies. The alarm and the three
+               switches are electrically connected in such a manner that the
+               alarm is actuated if the first switch is closed and if either the
+               second or third switch is closed, indicating that the wheelchair
+               seat is unoccupied and at least one of the brakes is disengaged.},
+  url       = {http://dx.doi.org/10.1515/9781400829439}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
