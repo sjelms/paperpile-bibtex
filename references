@@ -32883,6 +32883,17 @@
   url       = {http://dx.doi.org/10.1515/9781400829439}
 }
 
+@BOOK{Mokyr2026-vm,
+  title     = {A culture of growth},
+  author    = {Mokyr, Joel},
+  publisher = {Princeton University Press},
+  location  = {Princeton, NJ},
+  date      = {2026-09-01},
+  pagetotal = {432},
+  isbn      = {9780691292496},
+  language  = {en}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
