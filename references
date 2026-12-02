@@ -77841,3 +77841,13 @@
   language  = {en},
   origdate  = {1999}
 }
+
+@BOOK{Bizley2010-ns,
+  title     = {Architecture in Detail {II}},
+  author    = {Bizley, Graham},
+  publisher = {Routledge},
+  location  = {London, England},
+  date      = {2010-08-20},
+  pagetotal = {224},
+  isbn      = {9781136443923}
+}
