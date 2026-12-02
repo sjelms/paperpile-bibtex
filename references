@@ -77764,7 +77764,8 @@
                insights into a matter of fundamental concern to a range of
                disciplines including economics, economic history, political
                economy, the history of technology, and the history of science.},
-  url       = {http://dx.doi.org/10.1515/9781400829439}
+  url       = {http://dx.doi.org/10.1515/9781400829439},
+  keywords  = {RNIB;Economics;ePub;Labor;git-lit}
 }
 
 @BOOK{Mokyr2016-bp,
@@ -77804,6 +77805,7 @@
                in other countries and spread their thinking across borders. In
                contrast, China’s version of the Enlightenment remained
                controlled by the ruling elite.},
+  keywords  = {RNIB;Economics;ePub;Labor;git-lit},
   language  = {en}
 }
 
@@ -77832,6 +77834,7 @@
                edition of The British Industrial Revolution is an essential book
                for economic historians and, indeed, for any historian of Great
                Britain in the eighteenth and nineteenth centuries.},
+  keywords  = {RNIB;Economics;ePub;Labor;git-lit},
   language  = {en},
   origdate  = {1999}
 }
