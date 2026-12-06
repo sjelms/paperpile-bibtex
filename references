@@ -30862,21 +30862,6 @@
   language   = {fr}
 }
 
-@ARTICLE{Greeno1989-yz,
-  title        = {A perspective on thinking},
-  author       = {Greeno, James G},
-  journaltitle = {The American Psychologist},
-  publisher    = {American Psychological Association (APA)},
-  volume       = {44},
-  issue        = {2},
-  pages        = {134--141},
-  date         = {1989},
-  doi          = {10.1037/0003-066x.44.2.134},
-  issn         = {0003-066X,1935-990X},
-  url          = {http://dx.doi.org/10.1037/0003-066x.44.2.134},
-  language     = {en}
-}
-
 @ONLINE{UNC-CH-Writing-Center2022-pm,
   title     = {{ADHD} and Graduate Writing},
   author    = {{UNC-CH Writing Center}},
@@ -31098,6 +31083,31 @@
   url       = {http://dx.doi.org/10.4324/9780203030103},
   keywords  = {EPubs Books;Philosophy;\_BibTex to MD Git;ePub;Philosophy of
                Education;Psychology;git-lit}
+}
+
+@ARTICLE{Greeno1989-yz,
+  title        = {A perspective on thinking},
+  author       = {Greeno, James G},
+  journaltitle = {The American Psychologist},
+  publisher    = {American Psychological Association (APA)},
+  volume       = {44},
+  issue        = {2},
+  pages        = {134--141},
+  date         = {1989},
+  doi          = {10.1037/0003-066x.44.2.134},
+  issn         = {0003-066X,1935-990X},
+  abstract     = {Research on general thinking abilities—productive, higher
+                  order, critical, and creative thinking—has progressed slowly
+                  compared with the rapid progress that has been made in the
+                  study of cognitive structures and procedures. As alternatives
+                  to currently prevailing assumptions, three framing assumptions
+                  for the study of thinking are proposed, involving situated
+                  cognition, personal and social epistemologies, and conceptual
+                  competence. Evidence consistent with these assumptions is
+                  outlined, and topics in the psychology of thinking are
+                  discussed in relation to the assumptions.},
+  url          = {http://dx.doi.org/10.1037/0003-066x.44.2.134},
+  language     = {en}
 }
 
 @ARTICLE{Flanagan2007-qn,
