@@ -40279,28 +40279,29 @@
 }
 
 @BOOK{Flyvbjerg2001-hb,
-  title     = {Making Social Science Matter: Why Social Inquiry Fails And How It
-               Can Succeed Again},
-  author    = {Flyvbjerg, Bent},
-  publisher = {Cambridge University Press},
-  location  = {Cambridge, England},
-  date      = {2001-01-18},
-  pagetotal = {216},
-  isbn      = {9780521772686},
-  abstract  = {Making Social Science Matter presents an exciting new approach to
-               the social and behavioral sciences including theoretical
-               argument, methodological guidelines, and examples of practical
-               application. Why has social science failed in attempts to emulate
-               natural science and produce normal theory? Bent Flyvbjerg argues
-               that the strength of social sciences lies in its rich, reflexive
-               analysis of values and power, essential to the social and
-               economic development of any society. Richly informed, powerfully
-               argued, and clearly written, this book opens up a new future for
-               the social sciences. Its empowering message will make it required
-               reading for students and academics across the social and
-               behavioral sciences.},
-  keywords  = {RNIB;git-lit},
-  language  = {en}
+  title      = {Making Social Science Matter: Why Social Inquiry Fails And How
+                It Can Succeed Again},
+  author     = {Flyvbjerg, Bent},
+  translator = {Sampson, Steven},
+  publisher  = {Cambridge University Press},
+  location   = {Cambridge, England},
+  date       = {2001-01-18},
+  pagetotal  = {216},
+  isbn       = {9780521772686},
+  abstract   = {Making Social Science Matter presents an exciting new approach
+                to the social and behavioral sciences including theoretical
+                argument, methodological guidelines, and examples of practical
+                application. Why has social science failed in attempts to
+                emulate natural science and produce normal theory? Bent
+                Flyvbjerg argues that the strength of social sciences lies in
+                its rich, reflexive analysis of values and power, essential to
+                the social and economic development of any society. Richly
+                informed, powerfully argued, and clearly written, this book
+                opens up a new future for the social sciences. Its empowering
+                message will make it required reading for students and academics
+                across the social and behavioral sciences.},
+  keywords   = {RNIB;git-lit},
+  language   = {en}
 }
 
 @ARTICLE{Allen2017-wa,
