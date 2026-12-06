@@ -75912,12 +75912,12 @@
                demand;VET;git-lit}
 }
 
-@BOOK{Winch2002-nc,
-  title     = {The philosophy of human learning},
+@BOOK{Winch1998-ak,
+  title     = {The Philosophy of Human Learning},
   author    = {Winch, Christopher},
   publisher = {Routledge},
   location  = {London, England},
-  date      = {2002-01-04},
+  date      = {1998},
   pagetotal = {232},
   doi       = {10.4324/9780203030103},
   isbn      = {9781134717828,9781134717828},
