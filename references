@@ -21570,6 +21570,13 @@
   language     = {en}
 }
 
+@BOOK{Plato1763-aw,
+  title      = {The Republic},
+  author     = {{Plato}},
+  translator = {Spens, Harry},
+  date       = {1763}
+}
+
 @ARTICLE{Liker2006-as,
   title        = {The Toyota Way in Services: The Case of Lean Product
                   Development},
