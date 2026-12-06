@@ -31490,15 +31490,6 @@
                  demand;Labor;git-lit;AEC}
 }
 
-@BOOK{Ryle2009-ro,
-  title     = {The concept of mind},
-  author    = {Ryle, Gilbert},
-  publisher = {Routledge},
-  location  = {London, England},
-  date      = {2009-05-29},
-  isbn      = {9780203875858}
-}
-
 @ARTICLE{Sylte2020-oo,
   title        = {Predicting the future competence needs in working life:
                   Didactical implications for {VET}},
@@ -32231,6 +32222,23 @@
   keywords     = {\_BibTex to MD Git;VET;Knowledge - Skill Acquisition;Skill
                   demand;Training;git-lit},
   language     = {en}
+}
+
+@BOOK{Ryle1949-jc,
+  title     = {The Concept of Mind},
+  author    = {Ryle, Gilbert},
+  publisher = {Routledge},
+  location  = {London, England},
+  date      = {1949},
+  pagetotal = {384},
+  doi       = {10.4324/9780203875858},
+  isbn      = {9780203875858},
+  abstract  = {Described by Ryle as a ‘sustained piece of analytical
+               hatchet-work’ on Cartesian dualism, The Concept of Mind is a
+               radical and controversial attempt to jettison once and for all
+               what Ryle called ‘the ghost in the machine’: Descartes’ argument
+               that mind and body are two separate entities.},
+  url       = {https://doi.org/10.4324/9780203875858}
 }
 
 @BOOK{Gilbreth1909-ix,
