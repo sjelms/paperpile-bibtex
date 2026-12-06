@@ -75863,6 +75863,19 @@
                demand;VET;git-lit}
 }
 
+@INBOOK{Billett2020-rv,
+  title     = {Working and learning},
+  author    = {Billett, Stephen},
+  booktitle = {Learning in the workplace},
+  publisher = {Routledge},
+  pages     = {13--40},
+  date      = {2020-07-16},
+  doi       = {10.4324/9781003116318-3},
+  isbn      = {9781003116318},
+  url       = {http://dx.doi.org/10.4324/9781003116318-3},
+  keywords  = {Learning-In-Workplace-Billett2001-nj}
+}
+
 @BOOK{Winch1998-ak,
   title     = {The Philosophy of Human Learning},
   author    = {Winch, Christopher},
