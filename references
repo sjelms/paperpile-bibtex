@@ -21574,7 +21574,8 @@
   title      = {The Republic},
   author     = {{Plato}},
   translator = {Spens, Harry},
-  date       = {1763}
+  date       = {1763},
+  keywords   = {ePub}
 }
 
 @ARTICLE{Liker2006-as,
