@@ -38854,8 +38854,8 @@
   issn         = {1077-8004,1552-7565},
   url          = {https://doi.org/10.1177/1077800405284363},
   keywords     = {RDL [CCME0041];Journal Articles;Case-Study
-                  Research;Marx\_Labor;Research Methods;git-lit;Fieldwork
-                  Methodology;PhD Support and Training}
+                  Research;Marx\_Labor;\_BibTex to MD Git;Research
+                  Methods;git-lit;Fieldwork Methodology;PhD Support and Training}
 }
 
 @ARTICLE{Friese2026-pb,
@@ -41795,7 +41795,7 @@
                   happy endings led him to a misleading account of economic
                   development. The Hiding Hand is usually malevolent.},
   url          = {http://dx.doi.org/10.1353/sor.2016.0063},
-  keywords     = {RWL-7;EoC-Essential;git-lit}
+  keywords     = {RWL-7;\_BibTex to MD Git;EoC-Essential;git-lit}
 }
 
 @ARTICLE{Drake2025-nv,
