@@ -21046,11 +21046,12 @@
 
 @ARTICLE{Collins1991-es,
   title        = {Cognitive Apprenticeship: Making Thinking Visible},
-  author       = {Collins, A and Brown, J and Holum, A},
+  author       = {Collins, Allan M and Brown, John Seely and Holum, Ann},
   journaltitle = {American Educator: The Professional Journal of the American
                   Federation of Teachers},
+  volume       = {15},
   date         = {1991},
-  abstract     = {IN ANCIENT times, teaching and learning were accomplished
+  abstract     = {In ancient times, teaching and learning were accomplished
                   through apprenticeship: We taught our children how to speak,
                   grow crops, craft cabinets, or tailor clothes by showing them
                   how and by helping them do it. Apprenticeship was the vehicle
