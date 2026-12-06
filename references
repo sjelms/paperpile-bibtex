@@ -21050,6 +21050,7 @@
   journaltitle = {American Educator: The Professional Journal of the American
                   Federation of Teachers},
   volume       = {15},
+  issue        = {3},
   date         = {1991},
   abstract     = {In ancient times, teaching and learning were accomplished
                   through apprenticeship: We taught our children how to speak,
@@ -21096,8 +21097,6 @@
                   aspects of expertise invisible to students. Too little
                   attention is paid to the reasoning and strategies that experts
                   employ when they acquire knowledge or …},
-  url          = {https://www.semanticscholar.org/paper/1b99ff8dbb7b100b36cdab2e13507691d0c6f4dd},
-  urldate      = {2022-10-31},
   keywords     = {Journal Articles;Research Methods;\_New Literature},
   language     = {en}
 }
