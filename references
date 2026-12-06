@@ -31490,6 +31490,15 @@
                  demand;Labor;git-lit;AEC}
 }
 
+@BOOK{Ryle2009-ro,
+  title     = {The concept of mind},
+  author    = {Ryle, Gilbert},
+  publisher = {Routledge},
+  location  = {London, England},
+  date      = {2009-05-29},
+  isbn      = {9780203875858}
+}
+
 @ARTICLE{Sylte2020-oo,
   title        = {Predicting the future competence needs in working life:
                   Didactical implications for {VET}},
