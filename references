@@ -7349,8 +7349,8 @@
                   for presenting “thick description” in written reports.},
   url          = {http://dx.doi.org/10.46743/2160-3715/2006.1666},
   keywords     = {PhD Study and Support;Theory and Methods;\_BibTex to MD
-                  Git;llm-wiki-workflow;PhD Support and Training;Research
-                  Methods;git-lit},
+                  Git;llm-wiki-workflow;Gilbert-Ryle;PhD Support and
+                  Training;Research Methods;git-lit},
   language     = {en}
 }
 
@@ -7608,7 +7608,8 @@
                discourse by making diverse systems of meaning intelligible.},
   chapter   = {1},
   keywords  = {Theory and Methods;\_BibTex to MD
-               Git;llm-wiki-workflow;Marx\_Labor;Research Methods;git-lit}
+               Git;llm-wiki-workflow;Marx\_Labor;Gilbert-Ryle;Research
+               Methods;git-lit}
 }
 
 @ARTICLE{Friese2026-pb,
@@ -9207,7 +9208,7 @@
                creativity might be fostered in future professionals.},
   url       = {http://dx.doi.org/10.4324/9781315237473},
   keywords  = {EPubs Books;\_BibTex to MD Git;llm-wiki-workflow;003\_Theoretical
-               Framework;003\_NBLM;Knowledge - Skill
+               Framework;003\_NBLM;Gilbert-Ryle;Knowledge - Skill
                Acquisition;ePub;RNIB;git-lit}
 }
 
@@ -11993,7 +11994,8 @@
                and behavior or attitudes that can prevent the development of
                reflectiveness.},
   keywords  = {\_BibTex to MD Git;llm-wiki-workflow;003\_Theoretical
-               Framework;003\_NBLM;RNIB;Knowledge - Skill Acquisition;git-lit},
+               Framework;003\_NBLM;Gilbert-Ryle;RNIB;Knowledge - Skill
+               Acquisition;git-lit},
   language  = {en}
 }
 
@@ -12544,7 +12546,7 @@
   url       = {https://www.taylorfrancis.com/chapters/edit/10.4324/9780203571644-21/conceptualization-measurement-learning-work-paul-hager},
   keywords  = {Workplace Learning in Context;\_BibTex to MD
                Git;llm-wiki-workflow;EPubs Books;003\_Theoretical
-               Framework;003\_NBLM;Book (child);ePub;Workplace
+               Framework;003\_NBLM;Gilbert-Ryle;Book (child);ePub;Workplace
                Learning;VET;Cross Ref Chapter;git-lit}
 }
 
@@ -17661,8 +17663,8 @@
   isbn      = {9781134717897},
   url       = {http://dx.doi.org/10.4324/9780203994450-9},
   keywords  = {Life\_Work\_Learning;\_BibTex to MD Git;003\_Theoretical
-               Framework;Book (child);Knowledge - Skill Acquisition;Workplace
-               Learning;ePub;git-lit}
+               Framework;Gilbert-Ryle;Book (child);Knowledge - Skill
+               Acquisition;Workplace Learning;ePub;git-lit}
 }
 
 @INBOOK{Beckett2002-qo,
@@ -17678,8 +17680,8 @@
   isbn      = {9781134717897},
   url       = {http://dx.doi.org/10.4324/9780203994450-8},
   keywords  = {Life\_Work\_Learning;\_BibTex to MD Git;003\_Theoretical
-               Framework;Book (child);Knowledge - Skill Acquisition;Workplace
-               Learning;ePub;git-lit}
+               Framework;Gilbert-Ryle;Book (child);Knowledge - Skill
+               Acquisition;Workplace Learning;ePub;git-lit}
 }
 
 @INBOOK{Beckett2002-ya,
@@ -18299,8 +18301,8 @@
                competencies. This chapter deals with all these issues.},
   url       = {http://dx.doi.org/10.4324/9780203994450-4},
   keywords  = {Life\_Work\_Learning;\_BibTex to MD Git;003\_Theoretical
-               Framework;Book (child);Knowledge - Skill Acquisition;Workplace
-               Learning;ePub;git-lit}
+               Framework;Gilbert-Ryle;Book (child);Knowledge - Skill
+               Acquisition;Workplace Learning;ePub;git-lit}
 }
 
 @INBOOK{Beckett2002-oz,
@@ -18362,8 +18364,8 @@
                learning.},
   url       = {http://dx.doi.org/10.4324/9780203994450-11},
   keywords  = {Life\_Work\_Learning;\_BibTex to MD Git;003\_Theoretical
-               Framework;Book (child);Knowledge - Skill Acquisition;Workplace
-               Learning;ePub;git-lit}
+               Framework;Gilbert-Ryle;Book (child);Knowledge - Skill
+               Acquisition;Workplace Learning;ePub;git-lit}
 }
 
 @ARTICLE{Minooei2020-uz,
@@ -21104,6 +21106,7 @@
                beliefs, desires, knowledge, intentions, etc., of groups and
                organizations).},
   series    = {Elements in Metaphysics},
+  keywords  = {Gilbert-Ryle},
   language  = {en}
 }
 
@@ -21153,6 +21156,7 @@
                   visualisations, contributing to expertise sharing in this
                   domain.},
   url          = {http://dx.doi.org/10.1007/s10606-025-09532-2},
+  keywords     = {Gilbert-Ryle},
   language     = {en}
 }
 
@@ -28948,6 +28952,7 @@
                   colleagues, and to do so routinely, we are well advised to
                   ‘take the concept of practice seriously’.},
   url          = {http://dx.doi.org/10.1007/s10606-024-09488-9},
+  keywords     = {Gilbert-Ryle},
   language     = {en}
 }
 
@@ -29073,8 +29078,8 @@
                problems of greatest human concern. The practitioner must choose.},
   url       = {https://www.taylorfrancis.com/chapters/mono/10.4324/9780203994450-2},
   keywords  = {Life\_Work\_Learning;\_BibTex to MD Git;003\_Theoretical
-               Framework;Book (child);Knowledge - Skill Acquisition;Workplace
-               Learning;ePub;git-lit}
+               Framework;Gilbert-Ryle;Book (child);Knowledge - Skill
+               Acquisition;Workplace Learning;ePub;git-lit}
 }
 
 @BOOK{Woodford2003-fj,
@@ -31052,7 +31057,7 @@
                the policy agenda – from Sector Skills Councils (SSCs) to the
                Leitch Review (2006) on World Class Skills .},
   url       = {https://www.taylorfrancis.com/chapters/edit/10.4324/9780203814796-7/skill-concept-manufactured-england-christopher-winch?context=ubx&refId=e7ee262d-baf5-4af1-964b-ca7f5e4cb18f},
-  keywords  = {\_BibTex to MD Git;Knowledge-Skills-Competence;Book
+  keywords  = {\_BibTex to MD Git;Knowledge-Skills-Competence;Gilbert-Ryle;Book
                (child);ePub;Knowledge - Skill Acquisition;Skill
                demand;VET;git-lit}
 }
@@ -32219,8 +32224,8 @@
                   account the social construction of terms such as ‘skills’ and
                   ‘qualifications’.},
   url          = {http://dx.doi.org/10.1080/03054980701782098},
-  keywords     = {\_BibTex to MD Git;VET;Knowledge - Skill Acquisition;Skill
-                  demand;Training;git-lit},
+  keywords     = {\_BibTex to MD Git;Gilbert-Ryle;VET;Knowledge - Skill
+                  Acquisition;Skill demand;Training;git-lit},
   language     = {en}
 }
 
@@ -32240,7 +32245,8 @@
                that mind and body are two separate entities.},
   url       = {https://doi.org/10.4324/9780203875858},
   keywords  = {\_BibTex to MD Git;EPubs
-               Books;ePub;RNIB;Psychology;git-lit;Philosophy of Education}
+               Books;Gilbert-Ryle;ePub;RNIB;Psychology;git-lit;Philosophy of
+               Education}
 }
 
 @BOOK{Gilbreth1909-ix,
@@ -33042,8 +33048,8 @@
   note      = {Unpublished book},
   keywords  = {diagnosis ; reasoning ; dialogues ; computational mathetics ;
                instructions;2\_Upgrade MAY 2023;\_BibTex to MD
-               Git;llm-wiki-workflow;Marx\_Labor;Intelligent Tutoring Systems
-               (ITS);AIEd;Cited for Frontiers;git-lit}
+               Git;llm-wiki-workflow;Marx\_Labor;Gilbert-Ryle;Intelligent
+               Tutoring Systems (ITS);AIEd;Cited for Frontiers;git-lit}
 }
 
 @AUDIO{Dede2009-zt,
@@ -33516,8 +33522,8 @@
                   views through three brief case studies drawn from recent
                   research.},
   keywords     = {3\_Upgrade OCT 2023;Upgrade Viva Prep Reading;\_BibTex to MD
-                  Git;llm-wiki-workflow;Knowledge - Skill Acquisition;Workplace
-                  Learning;git-lit}
+                  Git;llm-wiki-workflow;Gilbert-Ryle;Knowledge - Skill
+                  Acquisition;Workplace Learning;git-lit}
 }
 
 @ARTICLE{Haddaway2020-pv,
@@ -34748,7 +34754,7 @@
   note      = {pp. 192-210},
   keywords  = {Theory and Methodology in Social and Educational
                Research;Critical Realism;\_BibTex to MD
-               Git;llm-wiki-workflow;Marx\_Labor;Vygotsky;git-lit},
+               Git;llm-wiki-workflow;Marx\_Labor;Vygotsky;Gilbert-Ryle;git-lit},
   language  = {en}
 }
 
@@ -35481,7 +35487,8 @@
                  development, expansive-restrictive continuum;UCL PhD Research
                  Proposals and Thesis;\_BibTex to MD
                  Git;ERC-ex-re;llm-wiki-workflow;003\_Theoretical
-                 Framework;003\_NBLM;UCL;Workplace Learning;Labor;git-lit;Thesis},
+                 Framework;003\_NBLM;Gilbert-Ryle;UCL;Workplace
+                 Learning;Labor;git-lit;Thesis},
   language    = {en}
 }
 
@@ -43833,9 +43840,9 @@
                in courses on professional development and adult and vocational
                learning.},
   url       = {http://dx.doi.org/10.4324/9781003116318},
-  keywords  = {EPubs Books;\_BibTex to MD Git;003\_Theoretical Framework;\_In
-               Notion;\_In Readwise;ePub;VET;Workplace Learning;\_In
-               ClickUp;git-lit},
+  keywords  = {EPubs Books;\_BibTex to MD Git;003\_Theoretical
+               Framework;Gilbert-Ryle;\_In Notion;\_In
+               Readwise;ePub;VET;Workplace Learning;\_In ClickUp;git-lit},
   language  = {en}
 }
 
@@ -44421,7 +44428,7 @@
                concerning the nature of expertise in vocational and professional
                education, including attempts to provide a theory of expertise.},
   url       = {https://play.google.com/store/books/details?id=ZfRGAQAAQBAJ},
-  keywords  = {\_BibTex to MD Git;EPubs Books;ePub;Philosophy of
+  keywords  = {\_BibTex to MD Git;EPubs Books;Gilbert-Ryle;ePub;Philosophy of
                Education;VET;git-lit},
   language  = {en}
 }
@@ -49224,7 +49231,7 @@
                knowledge—tradition, inherited practices, implied values, and
                prejudgments—is a crucial part of scientific knowledge.},
   keywords  = {\_BibTex to MD Git;llm-wiki-workflow;003\_Theoretical
-               Framework;Marx\_Labor;git-lit},
+               Framework;Marx\_Labor;Gilbert-Ryle;git-lit},
   language  = {en}
 }
 
@@ -53727,7 +53734,8 @@
   url          = {http://dx.doi.org/10.1080/13636820200200197},
   keywords     = {Notion Catalogued;2\_Upgrade MAY 2023;Journal
                   Articles;VET-TVET;3\_Upgrade OCT 2023;\_BibTex to MD Git;BSSC
-                  Seed Fund for AI Research;llm-wiki-workflow;Knowledge - Skill
+                  Seed Fund for AI
+                  Research;llm-wiki-workflow;Gilbert-Ryle;Knowledge - Skill
                   Acquisition;Workplace Learning;\_Mark Up;Cited for
                   Frontiers;\_In Readwise;Training;\_Cataloged;VET;git-lit}
 }
@@ -56882,7 +56890,7 @@
   keywords  = {Artificial intelligence;Knowledge representation;Knowledge
                management;Cognition;Decision making;Information
                systems;Humans;Bridges;Lakes;Notion Catalogued;\_BibTex to MD
-               Git;llm-wiki-workflow;Knowledge - Skill
+               Git;llm-wiki-workflow;Gilbert-Ryle;Knowledge - Skill
                Acquisition;\_Cataloged;git-lit}
 }
 
@@ -58618,7 +58626,7 @@
                   and informal networks in an ethnography of immigrant Latinos
                   who met to socialize and play soccer in a Los Angeles park.},
   url          = {https://journals.sagepub.com/doi/10.1177/0049124115626171},
-  keywords     = {Rapid Qualitative Research;Fieldwork Methodology}
+  keywords     = {Rapid Qualitative Research;Gilbert-Ryle;Fieldwork Methodology}
 }
 
 @ARTICLE{Kirsh2013-uo,
@@ -61812,8 +61820,8 @@
                    operational models for facilitating the dynamic creation of
                    appropriate organizational knowledge.},
   url           = {http://www.jstor.org/stable/2635068},
-  keywords      = {Journal Articles;\_BibTex to MD Git;Knowledge - Skill
-                   Acquisition;git-lit},
+  keywords      = {Journal Articles;\_BibTex to MD Git;Gilbert-Ryle;Knowledge -
+                   Skill Acquisition;git-lit},
   origpublisher = {Institute for Operations Research and the Management Sciences}
 }
 
@@ -65490,8 +65498,8 @@
   doi       = {10.1007/978-1-4614-5583-7_359},
   isbn      = {9781461455837},
   url       = {https://doi.org/10.1007/978-1-4614-5583-7_359},
-  keywords  = {Theory and Methods;Marx\_Labor;\_In Notion;\_In Readwise;Research
-               Methods;\_New Literature}
+  keywords  = {Theory and Methods;Marx\_Labor;Gilbert-Ryle;\_In Notion;\_In
+               Readwise;Research Methods;\_New Literature}
 }
 
 @ARTICLE{Blunden1997-hh,
@@ -67754,7 +67762,8 @@
                   conceptualise expertise at the particular community of
                   practice, rather than at some disembedded level of practice},
   url          = {https://doi.org/10.1080/1363682960480203},
-  keywords     = {VET-TVET;\_BibTex to MD Git;llm-wiki-workflow;VET;git-lit}
+  keywords     = {VET-TVET;\_BibTex to MD
+                  Git;llm-wiki-workflow;Gilbert-Ryle;VET;git-lit}
 }
 
 @ARTICLE{Zhang1994-bh,
@@ -69462,7 +69471,7 @@
                irreducibly a social endeavour.},
   url       = {http://dx.doi.org/10.1007/978-94-6091-915-2_7},
   keywords  = {The Knowledge Economy and Lifelong Learning
-               2012;Marx\_Labor;\_BibTex to MD Git;\_In Notion;\_In
+               2012;Marx\_Labor;\_BibTex to MD Git;Gilbert-Ryle;\_In Notion;\_In
                Readwise;VET;Workplace Learning;UCL;git-lit;Book (child)}
 }
 
@@ -70101,8 +70110,8 @@
                   empirical studies on the effects of technological innovation
                   and societal developments.},
   url          = {https://akjournals.com/view/journals/063/12/3/article-p276.xml},
-  keywords     = {WALF - Improving Working as Learning ;\_In Notion;\_In
-                  Readwise;VET;Workplace Learning;\_New Literature}
+  keywords     = {WALF - Improving Working as Learning ;Gilbert-Ryle;\_In
+                  Notion;\_In Readwise;VET;Workplace Learning;\_New Literature}
 }
 
 @ARTICLE{Ahlgren2011-ye,
@@ -74278,7 +74287,8 @@
   doi       = {10.4324/9780080454979},
   isbn      = {9781136398018},
   url       = {https://www.google.com/books/edition/How_Designers_Think/0akrBgAAQBAJ?hl=de&gbpv=0},
-  keywords  = {EPubs Books;\_BibTex to MD Git;llm-wiki-workflow;ePub;git-lit}
+  keywords  = {EPubs Books;\_BibTex to MD
+               Git;llm-wiki-workflow;Gilbert-Ryle;ePub;git-lit}
 }
 
 @ARTICLE{Mitchell2022-ds,
