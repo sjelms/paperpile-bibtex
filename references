@@ -58855,6 +58855,39 @@
                   Acquisition;git-lit}
 }
 
+@BOOK{Flyvbjerg2017-ty,
+  title     = {The Oxford Handbook of Megaproject Management},
+  author    = {Flyvbjerg, Bent},
+  publisher = {Oxford University Press},
+  location  = {Oxford, England},
+  date      = {2017-06-01},
+  pagetotal = {600},
+  isbn      = {9780191046179,9780191046162},
+  abstract  = {The Oxford Handbook of Megaproject Management provides
+               state-of-the-art scholarship in the emerging field of megaproject
+               management. Megaprojects are large, complex projects which
+               typically cost billions of dollars and impact millions of people,
+               like building a high-speed rail line, a megadam, a national
+               health or pensions IT system, a new wide-body aircraft, or
+               staging the Olympics. The book contains 25 chapters written
+               especially for this volume, covering all aspects of megaproject
+               management, from front-end planning to actual project delivery,
+               including how to deal with stakeholders, risk, finance,
+               complexity, innovation, governance, ethics, project breakdowns,
+               and scale itself. Individual chapters cover the history of the
+               field and relevant theory, from behavioral economics to lock-in
+               and escalation to systems integration and theories of agency and
+               power. All geographies are covered - from the US to China, Europe
+               to Africa, South America to Australia - as are a wide range of
+               project types, from "hard" infrastructure to "soft" change
+               projects. In-depth case studies illustrate salient points. The
+               Handbook offers a rigorous, research-oriented, up-to-date
+               academic view of the discipline, based on high-quality data and
+               strong theory. It will be an indispensable resource for students,
+               academics, policy makers, and practitioners.},
+  language  = {en}
+}
+
 @INBOOK{Smith1776-ft,
   title      = {Of the Causes of Improvement in the productive Powers of Labour},
   shorttitle = {The Wealth of Nations},
