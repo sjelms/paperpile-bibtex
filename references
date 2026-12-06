@@ -21570,14 +21570,6 @@
   language     = {en}
 }
 
-@BOOK{Plato1763-aw,
-  title      = {The Republic},
-  author     = {{Plato}},
-  translator = {Spens, Harry},
-  date       = {1763},
-  keywords   = {ePub}
-}
-
 @ARTICLE{Liker2006-as,
   title        = {The Toyota Way in Services: The Case of Lean Product
                   Development},
@@ -30868,6 +30860,14 @@
                 expenses.},
   keywords   = {\_BibTex to MD Git;Econ-Labor;Economics;git-lit},
   language   = {fr}
+}
+
+@BOOK{Plato1763-aw,
+  title      = {The Republic},
+  author     = {{Plato}},
+  translator = {Spens, Harry},
+  date       = {1763},
+  keywords   = {Philosophy;Kindle;EPubs Books;ePub}
 }
 
 @ONLINE{UNC-CH-Writing-Center2022-pm,
