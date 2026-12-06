@@ -31070,6 +31070,19 @@
                demand;VET;git-lit}
 }
 
+@INBOOK{Billett2020-fz,
+  title     = {A workplace curriculum model},
+  author    = {Billett, Stephen},
+  booktitle = {Learning in the workplace},
+  publisher = {Routledge},
+  pages     = {103--139},
+  date      = {2020-07-16},
+  doi       = {10.4324/9781003116318-7},
+  isbn      = {9781003116318},
+  url       = {http://dx.doi.org/10.4324/9781003116318-7},
+  keywords  = {Learning-In-Workplace-Billett2001-nj}
+}
+
 @BOOK{Winch1998-ak,
   title     = {The Philosophy of Human Learning},
   author    = {Winch, Christopher},
