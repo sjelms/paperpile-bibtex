@@ -37912,15 +37912,14 @@
   language  = {en}
 }
 
-@ARTICLE{Knowles2002-ic,
-  title        = {Malcolm Knowles, informal adult education, self-direction, and
-                  andragogy},
-  author       = {Knowles, Malcolm},
-  journaltitle = {The encyclopedia of informal education},
-  date         = {2002},
-  url          = {https://infed.org/malcolm-knowles-informal-adult-education-self-direction-and-andragogy/},
-  keywords     = {Journal Articles;\_BibTex to MD Git;Andragogy;\_New
-                  Literature;git-lit}
+@BOOK{Knowles1970-yh,
+  title     = {The Modern Practice of Adult Education: Andragogy Versus Pedagogy},
+  author    = {Knowles, Malcolm Shepherd},
+  date      = {1970},
+  pagetotal = {384},
+  isbn      = {9780695814724},
+  keywords  = {Journal Articles;\_BibTex to MD Git;Andragogy;\_New
+               Literature;git-lit}
 }
 
 @REPORT{Miller2020-fp,
