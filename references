@@ -39229,6 +39229,52 @@
   language     = {en}
 }
 
+@ARTICLE{Schiavi2023-tn,
+  title        = {A {VR} training scenario editor for operation in construction
+                  based on {BIM} {4D} and domain expert authoring},
+  author       = {Schiavi, Barbara and Havard, Vincent and Beddiar, Karim and
+                  Baudry, David},
+  journaltitle = {Smart and Sustainable Built Environment},
+  publisher    = {Emerald},
+  volume       = {12},
+  issue        = {5},
+  pages        = {1074--1089},
+  date         = {2023-11-21},
+  doi          = {10.1108/sasbe-06-2022-0125},
+  issn         = {2046-6099,2046-6102},
+  abstract     = {PurposeVirtual Reality (VR) based training is an efficient and
+                  promising digital tool. In the construction industry, studies
+                  have been conducted on the realisation of VR scenarios for
+                  construction operations, but the challenges lie in procedural
+                  scenario creation based on the knowledge and digital data of
+                  the construction project. The purpose of this paper is to
+                  address this issue.Design/methodology/approachA new system and
+                  interface allowing an automatic generation of a VR scenario
+                  for operating procedure (OP) based on 4D Building Information
+                  Modelling (BIM) and tasks authoring by the domain experts are
+                  presented. The first process, Automatic Scenario Generation,
+                  generates assembly tasks based on the BIM metadata. The second
+                  process, Expert Scene and Scenario Authoring, allows adding
+                  tasks that cannot be modeled in the BIM OP.FindingsWith the 4D
+                  BIM methodology, the 3D model of building as well as the 3D
+                  OPs contain a time dimension representing the construction
+                  phases or planning. The evolution in time of the construction
+                  site and the tools and procedures adapted to each construction
+                  project must be integrated in the VR simulations. Moreover,
+                  domain experts should have control over the scenario and
+                  should be able to author tasks assigned to the operator in
+                  training.Originality/valueA Unified Modeling Language based
+                  framework allows the reuse of BIM metadata to create the
+                  scene, VR interactions and the assembly procedure; the
+                  assembly procedure is embedded in the virtual environment
+                  considering the time (4D) in the construction of the building
+                  and is used as a training scenario for the operator; and the
+                  training scenario can be refined by adding operational
+                  knowledge, such as quality.},
+  url          = {http://dx.doi.org/10.1108/sasbe-06-2022-0125},
+  language     = {en}
+}
+
 @BOOK{Beddiar2021-sz,
   title     = {Construction hors-site: {DfMA}, modulaire, {BIM} :
                l'industrialisation du bâtiment},
