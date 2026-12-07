@@ -78398,13 +78398,12 @@
                Git;Andragogy;git-lit;Education;Philosophy of Education}
 }
 
-@BOOK{National-Centre-for-Vocational-Education-Research-Leabrook-Australia-1994-vh,
-  title     = {Developing a competent workforce adult learning strategies for
-               vocational educators and trainers},
-  author    = {{National Centre for Vocational Education Research, Leabrook
-               (Australia).} and Gonczi, Andrew},
+@BOOK{Gonczi1992-no,
+  title     = {Developing a Competent Workforce: Adult Learning Strategies for
+               Vocational Educators and Trainers},
+  editor    = {Gonczi, Andrew},
   publisher = {National Cantre for Vocational Education Research},
-  date      = {1994-12},
+  date      = {1992},
   pagetotal = {306},
   isbn      = {9780863972621},
   abstract  = {The intent of this document is to provide teachers in vocational
