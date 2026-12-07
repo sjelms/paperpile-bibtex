@@ -33033,6 +33033,19 @@
   keywords  = {RWL-7;\_BibTex to MD Git;EoC-Further;RNIB;ePub;git-lit}
 }
 
+@BOOK{Knowles2025-tj,
+  title     = {The adult learner},
+  author    = {Knowles, Malcolm S and Holton, III, Elwood F and Swanson, Richard
+               A and Robinson, Petra A},
+  publisher = {Routledge},
+  location  = {London, England},
+  edition   = {9},
+  date      = {2025-01-16},
+  pagetotal = {392},
+  isbn      = {9780367417659},
+  language  = {en}
+}
+
 @BOOK{Mokyr2002-cx,
   title     = {The Gifts of Athena: Historical Origins of the Knowledge Economy},
   author    = {Mokyr, Joel},
