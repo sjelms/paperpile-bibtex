@@ -33033,6 +33033,16 @@
   keywords  = {RWL-7;\_BibTex to MD Git;EoC-Further;RNIB;ePub;git-lit}
 }
 
+@BOOK{Hilgard1966-il,
+  title     = {Theories of learning-third edition},
+  author    = {Hilgard, Ernest R and Bower, Gordon H},
+  publisher = {Appleton-Century-Crofts},
+  date      = {1966},
+  isbn      = {9780390441379},
+  abstract  = {Theories of learning explained up to the time of publication},
+  language  = {en}
+}
+
 @BOOK{Knowles2020-rt,
   title     = {The Adult Learner: The Definitive Classic in Adult Education and
                Human Resource Development},
