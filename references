@@ -33039,8 +33039,13 @@
   publisher = {Prentice Hall},
   location  = {Old Tappan, NJ},
   date      = {1966},
+  pagetotal = {686},
   isbn      = {9780390441379},
-  abstract  = {Theories of learning explained up to the time of publication},
+  abstract  = {Theoretical study of the learning process—covers psychological
+               aspects, connectionism, conditioning, systematic behaviour, sign
+               learning, information processing, psychodynamics, functionalism,
+               mathematical learning, neurophysiology, teaching and teaching and
+               training materials.},
   language  = {en}
 }
 
