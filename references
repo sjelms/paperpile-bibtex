@@ -33034,9 +33034,10 @@
 }
 
 @BOOK{Hilgard1966-il,
-  title     = {Theories of learning-third edition},
-  author    = {Hilgard, Ernest R and Bower, Gordon H},
-  publisher = {Appleton-Century-Crofts},
+  title     = {Theories of Learning},
+  author    = {Hilgard, Ernest Ropiequet and Bower, Gordon H},
+  publisher = {Prentice Hall},
+  location  = {Old Tappan, NJ},
   date      = {1966},
   isbn      = {9780390441379},
   abstract  = {Theories of learning explained up to the time of publication},
