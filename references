@@ -33033,22 +33033,6 @@
   keywords  = {RWL-7;\_BibTex to MD Git;EoC-Further;RNIB;ePub;git-lit}
 }
 
-@BOOK{Hilgard1966-il,
-  title     = {Theories of Learning},
-  author    = {Hilgard, Ernest Ropiequet and Bower, Gordon H},
-  publisher = {Prentice Hall},
-  location  = {Old Tappan, NJ},
-  date      = {1966},
-  pagetotal = {686},
-  isbn      = {9780390441379},
-  abstract  = {Theoretical study of the learning process—covers psychological
-               aspects, connectionism, conditioning, systematic behaviour, sign
-               learning, information processing, psychodynamics, functionalism,
-               mathematical learning, neurophysiology, teaching and teaching and
-               training materials.},
-  language  = {en}
-}
-
 @BOOK{Knowles2020-rt,
   title     = {The Adult Learner: The Definitive Classic in Adult Education and
                Human Resource Development},
@@ -33071,6 +33055,23 @@
   keywords  = {\_BibTex to MD Git;RNIB;ePub;Philosophy of Education;git-lit},
   language  = {en},
   origdate  = {1973}
+}
+
+@BOOK{Hilgard1966-il,
+  title     = {Theories of Learning},
+  author    = {Hilgard, Ernest Ropiequet and Bower, Gordon H},
+  publisher = {Prentice Hall},
+  location  = {Old Tappan, NJ},
+  date      = {1966},
+  pagetotal = {686},
+  isbn      = {9780390441379},
+  abstract  = {Theoretical study of the learning process—covers psychological
+               aspects, connectionism, conditioning, systematic behaviour, sign
+               learning, information processing, psychodynamics, functionalism,
+               mathematical learning, neurophysiology, teaching and teaching and
+               training materials.},
+  keywords  = {git-lit;Education;Philosophy of Education},
+  language  = {en}
 }
 
 @BOOK{Mokyr2002-cx,
