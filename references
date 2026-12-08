@@ -33768,12 +33768,14 @@
   origdate  = {2023}
 }
 
-@INBOOK{StevensonUnknown-im,
+@INBOOK{Stevenson2003-ad,
   title     = {Expertise for the workplace},
   author    = {Stevenson, John},
+  editor    = {Stevenson, John},
   booktitle = {Developing Vocational Expertise},
   publisher = {Routledge},
   pages     = {3--25},
+  date      = {2003},
   doi       = {10.4324/9781003115342-2},
   isbn      = {9781003115342},
   abstract  = {This chapter explains important characteristics of human
