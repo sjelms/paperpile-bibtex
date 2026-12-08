@@ -78579,6 +78579,19 @@
   language  = {en}
 }
 
+@INBOOK{Stevenson2012-lo,
+  title     = {Vocational Learning},
+  author    = {Stevenson, John C},
+  booktitle = {Encyclopedia of the Sciences of Learning},
+  publisher = {Springer US},
+  location  = {Boston, MA},
+  pages     = {3424--3427},
+  date      = {2012},
+  doi       = {10.1007/978-1-4419-1428-6_344},
+  isbn      = {9781441914279,9781441914286},
+  url       = {http://dx.doi.org/10.1007/978-1-4419-1428-6_344}
+}
+
 @BOOK{Ericsson2018-ln,
   title     = {The Cambridge Handbook of Expertise and Expert Performance},
   editor    = {Ericsson, Karl Anders and Hoffman, Robert R and Kozbelt, Aaron
