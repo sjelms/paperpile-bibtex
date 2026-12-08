@@ -33732,13 +33732,28 @@
 }
 
 @BOOK{Rauner2024-jm,
-  title     = {Handbook of fundamentals of modern vocational education},
+  title     = {Handbook of Fundamentals of Modern Vocational Education: Shaping
+               the World of Work},
   author    = {Rauner, Felix},
   publisher = {Springer Nature Singapore},
   location  = {Singapore},
   date      = {2024},
+  pagetotal = {1241},
   doi       = {10.1007/978-981-97-0987-8},
   isbn      = {9789819709861,9789819709878},
+  abstract  = {This book traces the foundations for the new interplay between
+               work, technology and education. It shows how the guiding idea of
+               co-designing the world of work has influenced vocational training
+               planning and research, as well as the design of vocational
+               training processes. The author delves into the time period from
+               the beginning of the 1980s to the present day in the 21st
+               century, and showcases knowledge from numerous national and
+               international projects on vocational education. This book serves
+               as a major reference book for researchers, practitioners, policy
+               makers and other stakeholders alike. The basis of the English
+               translation of this book from its German original manuscript was
+               done with the help of artificial intelligence. A subsequent human
+               revision of the content was done by the author.​},
   url       = {http://dx.doi.org/10.1007/978-981-97-0987-8},
   language  = {en}
 }
