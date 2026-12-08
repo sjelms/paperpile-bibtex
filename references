@@ -22886,6 +22886,42 @@
   keywords   = {TCOT 2024 Poster;\_New Literature;\_XR MR VR AR}
 }
 
+@INPROCEEDINGS{Bader2024-kq,
+  title      = {{VR}-based safety training program for high-rise construction
+                integrating Kolb’s learning model and the behaviorist learning
+                theory},
+  author     = {Bader, Sahar M and Abotaleb, Ibrahim and Hosny, Ossama},
+  booktitle  = {Computing in Civil Engineering 2023},
+  publisher  = {American Society of Civil Engineers},
+  location   = {Reston, VA},
+  eventtitle = {ASCE International Conference on Computing in Civil Engineering
+                2023},
+  venue      = {Corvallis, Oregon},
+  pages      = {639--646},
+  date       = {2024-01-25},
+  doi        = {10.1061/9780784485248.077},
+  abstract   = {Safety in high-rise construction remains an issue that raises
+                concerns in the industry across the globe. Since the industry is
+                labor-intensive, construction workers play a vital role in
+                enhancing the safety of construction sites. Yet, existing
+                training programs are increasingly being criticized for the lack
+                of trainees’ engagement and their emerging sense of exclusion,
+                leading to wide advocacy for the incorporation of VR technology
+                in safety training. Accordingly, this research aims to develop
+                VR-based safety training for the construction of the high-rise
+                buildings using a novel training methodology that is based on
+                the constructivist experiential learning and behaviorist
+                learning theories. The results of this pilot study revealed that
+                the framework has a significant potential in enhancing the
+                learning outcomes of the trainees. However, considerable
+                attention should be given to overcoming controller lags, the
+                provision of personalized feedback, the substitution of AI-based
+                to human-based feedback voice-overs, and the provision of a
+                pre-training theoretical session to further enhance the learning
+                outcomes of the trainees.},
+  url        = {http://dx.doi.org/10.1061/9780784485248.077}
+}
+
 @ARTICLE{Paulson1976-fe,
   title        = {Designing to Reduce Construction Costs},
   author       = {Paulson, Jr, Boyd C},
