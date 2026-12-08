@@ -33651,7 +33651,7 @@
   doi       = {10.1007/978-1-4419-1428-6_344},
   isbn      = {9781441914279,9781441914286},
   url       = {http://dx.doi.org/10.1007/978-1-4419-1428-6_344},
-  keywords  = {VET;git-lit}
+  keywords  = {\_BibTex to MD Git;VET;git-lit}
 }
 
 @BOOK{Ericsson2018-ln,
@@ -33730,7 +33730,8 @@
                expertise, and (b) an elaboration of how experiences in
                workplaces are generative of that expertise.},
   url       = {http://dx.doi.org/10.1017/9781316480748.008},
-  keywords  = {Book (child);git-lit;VET;ePub;RNIB;Workplace Learning}
+  keywords  = {\_BibTex to MD Git;Book (child);git-lit;VET;ePub;RNIB;Workplace
+               Learning}
 }
 
 @BOOK{Rauner2024-jm,
@@ -33757,7 +33758,7 @@
                done with the help of artificial intelligence. A subsequent human
                revision of the content was done by the author.​},
   url       = {http://dx.doi.org/10.1007/978-981-97-0987-8},
-  keywords  = {VET;Knowledge - Skill Acquisition;Skill
+  keywords  = {\_BibTex to MD Git;VET;Knowledge - Skill Acquisition;Skill
                demand;Education;ePub;RNIB;Workplace Learning;git-lit;Book
                (parent)},
   language  = {en},
