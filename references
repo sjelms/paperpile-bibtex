@@ -252,6 +252,20 @@
   keywords    = {Seed-Pending;\_BibTex to MD Git;Thesis;VET;AEC;git-lit}
 }
 
+@INBOOK{Fitts1964-fj,
+  title     = {Perceptual-Motor Skill {Learning11This} chapter is based in part
+               on research supported by the {U}. {S}. Air Force, Office of
+               Scientific Research, under Contract No. {AF} 49 (638)-449},
+  author    = {Fitts, Paul M},
+  booktitle = {Categories of Human Learning},
+  publisher = {Elsevier},
+  pages     = {243--285},
+  date      = {1964},
+  doi       = {10.1016/b978-1-4832-3145-7.50016-9},
+  isbn      = {9781483231457},
+  url       = {http://dx.doi.org/10.1016/b978-1-4832-3145-7.50016-9}
+}
+
 @INBOOK{Bock2015-ef,
   title     = {The Structure of this Volume},
   author    = {Bock, Thomas and Linner, Thomas},
