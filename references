@@ -78543,12 +78543,14 @@
   language     = {en}
 }
 
-@BOOK{Stevenson2021-rv,
-  title     = {Developing Vocational Expertise},
+@BOOK{Stevenson2003-ld,
+  title     = {Developing Vocational Expertise: Principles and issues in
+               vocational education},
   editor    = {Stevenson, John},
   publisher = {Routledge},
   location  = {London, England},
-  date      = {2021-03-31},
+  edition   = {1},
+  date      = {2003},
   pagetotal = {288},
   doi       = {10.4324/9781003115342},
   isbn      = {9781003115342},
