@@ -174,11 +174,6 @@
   keywords    = {Seed-Pending;\_BibTex to MD Git;Thesis;VET;AEC;git-lit}
 }
 
-@ONLINE{UnknownUnknown-gj,
-  url     = {https://www.jstor.org/stable/1816983},
-  urldate = {2026-12-08}
-}
-
 @INBOOK{Bock2015-ef,
   title     = {The Structure of this Volume},
   author    = {Bock, Thomas and Linner, Thomas},
