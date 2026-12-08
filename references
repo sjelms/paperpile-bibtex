@@ -33769,10 +33769,11 @@
 }
 
 @INBOOK{Stevenson2003-ad,
-  title     = {Expertise for the workplace},
+  title     = {Expertise for the Workplace},
   author    = {Stevenson, John},
   editor    = {Stevenson, John},
-  booktitle = {Developing Vocational Expertise},
+  booktitle = {Developing Vocational Expertise: Principles and Issues in
+               Vocational Education},
   publisher = {Routledge},
   pages     = {3--25},
   date      = {2003},
