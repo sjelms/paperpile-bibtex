@@ -78579,14 +78579,13 @@
 }
 
 @BOOK{Ericsson2018-ln,
-  title     = {Cambridge handbooks in psychology: The Cambridge handbook of
-               expertise and expert performance},
+  title     = {The Cambridge Handbook of Expertise and Expert Performance},
   editor    = {Ericsson, K Anders and Hoffman, Robert R and Kozbelt, Aaron and
                Williams, A Mark},
   publisher = {Cambridge University Press},
   location  = {Cambridge, England},
   edition   = {2},
-  date      = {2018-05-17},
+  date      = {2018-05-10},
   pagetotal = {984},
   doi       = {10.1017/9781316480748},
   isbn      = {9781107137554,9781107137554},
@@ -78606,5 +78605,6 @@
                aspects of expertise, such as general and practical intelligence,
                differences in brain activity, self-regulated learning,
                deliberate practice, aging, knowledge management, and creativity.},
+  series    = {Cambridge Handbooks in Psychology},
   url       = {http://dx.doi.org/10.1017/9781316480748}
 }
