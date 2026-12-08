@@ -78615,6 +78615,8 @@
   title     = {Developing Occupational Expertise through Everyday Work
                Activities and Interactions},
   author    = {Billett, Stephen and Harteis, Christian and Gruber, Hans},
+  editor    = {Ericsson, K Anders and Hoffman, Robert R and Kozbelt, Aaron and
+               Williams, A Mark},
   booktitle = {The Cambridge Handbook of Expertise and Expert Performance},
   publisher = {Cambridge University Press},
   pages     = {105--126},
