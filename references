@@ -33914,6 +33914,21 @@
                Acquisition;Psychology;Philosophy of Education;git-lit}
 }
 
+@ARTICLE{Williamson1971-le,
+  title        = {The Vertical Integration of Production: Market Failure
+                  Considerations},
+  author       = {Williamson, Oliver E},
+  journaltitle = {The American Economic Review},
+  publisher    = {American Economic Association},
+  volume       = {61},
+  issue        = {2},
+  pages        = {112--123},
+  date         = {1971},
+  issn         = {0002-8282},
+  url          = {http://www.jstor.org/stable/1816983},
+  urldate      = {2026-12-08}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
