@@ -9115,9 +9115,9 @@
   language  = {en}
 }
 
-@INBOOK{Bader2023-gm,
-  title     = {The incorporation of learning theories in {VR}-based safety
-               training programs within the construction industry},
+@INPROCEEDINGS{Bader2023-gm,
+  title     = {The Incorporation of Learning Theories in {VR}-Based Safety
+               Training Programs Within the Construction Industry},
   author    = {Bader, S and Abotaleb, I and Hosny, O and Nassar, K},
   booktitle = {Lecture Notes in Civil Engineering},
   publisher = {Springer International Publishing},
@@ -9127,6 +9127,41 @@
   doi       = {10.1007/978-3-031-34593-7_19},
   issn      = {2366-2557,2366-2565},
   isbn      = {9783031345920,9783031345937},
+  abstract  = {Virtual reality (VR) technology has gained wide momentum over the
+               past few years. Accordingly, it is rapidly becoming a solid
+               foundation for existing and future educational programs in
+               medical and engineering fields. VR aids in the provision of a
+               student-centered learning approach; creating learning experiences
+               that were not otherwise possible in real life. In the
+               construction industry, the use of VR showed significant potential
+               in enabling the development of a preventative culture in safety
+               training programs through enhanced hazard identification,
+               assessment, response, and mitigation skills. However, none of the
+               few existing attempts—albeit beneficial—has considered major
+               learning theories in the design of their VR-based training. In
+               fact, the understanding of adult learning processes is a matter
+               of serious concern for scholars and practitioners advocating any
+               educational reforms. This concern has been exacerbated with the
+               increasing advocacy for incorporating learning theory foundations
+               in game-based learning. In line with this, this research aims to
+               develop a conceptual framework for the integration of social
+               learning theories in the design and development of VR-based
+               safety training programs within the construction industry.
+               Accordingly, six main theories were analyzed to identify the main
+               principles that are most beneficial to VR-based safety training
+               models. In doing so, major adult learning attributes, such as
+               self-direction, problem/life-centeredness, learning orientations,
+               reflective learning, and others, were taken into account. The
+               results revealed that combining behaviorism, constructivism, and
+               andragogy would tap into all the learning needs of adult
+               learners, thereby aiding in the development of self-actualized
+               individuals who are capable of acquiring declarative and
+               procedural knowledge while adopting new problem-solving skills.
+               They also reveal the importance of stimulating emotions and
+               linking them to hazards. This research will help in significantly
+               improving future VR training models and amplifying their desired
+               outcomes, which in turn will enhance safety in construction
+               sites.},
   url       = {http://dx.doi.org/10.1007/978-3-031-34593-7_19},
   language  = {en}
 }
