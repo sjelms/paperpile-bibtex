@@ -27064,6 +27064,23 @@
   language  = {en}
 }
 
+@REPORT{Ramirez2026-ch,
+  type        = {resreport},
+  title       = {Workforce in motion: Skills and pathways to future jobs in the
+                 United States},
+  author      = {Ramírez, María Jesús and Ellingrud, Kweilin and Catlin, Tanguy
+                 and Castresana, Diego and Kortis, Anna},
+  institution = {McKinsey Global Institute},
+  date        = {2026-09-29},
+  pagetotal   = {82},
+  abstract    = {AI, automation, and broader structural trends are accelerating
+                 the reallocation of work across the US economy. Capturing its
+                 benefits requires developing new professional pathways and
+                 skills, and reducing barriers between declining and growing
+                 occupations.},
+  url         = {https://www.mckinsey.com/mgi/our-research/Workforce-in-motion-Skills-and-pathways-to-future-jobs-in-the-United-States}
+}
+
 @BOOK{Schatzki2001-ej,
   title     = {The Practice Turn in Contemporary Theory},
   editor    = {Schatzki, Theodore R and Knorr Cetina, Karin and von Savigny,
