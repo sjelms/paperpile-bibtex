@@ -7001,8 +7001,8 @@
 }
 
 @BOOK{Dixon2018-wu,
-  title     = {Sustainable futures in the built environment to 2050},
-  author    = {Dixon, Tim and Connaughton, John and Green, Stuart},
+  title     = {Sustainable Futures in the Built Environment to 2050: A Foresight
+               Approach to Construction and Development},
   editor    = {Dixon, Tim and Connaughton, John N and Green, Stuart},
   publisher = {John Wiley \& Sons},
   location  = {Nashville, TN},
@@ -7010,9 +7010,7 @@
   pagetotal = {408},
   doi       = {10.1002/9781119063834},
   isbn      = {9781119063810,9781119063834},
-  abstract  = {"Brings together leading thinking on issues of new professional
-               practice and on the future of a sustainable built environment
-               This book focuses on both construction and development issues,
+  abstract  = {This book focuses on both construction and development issues,
                and examines how we can transition to a sustainable future by the
                year 2050—bringing together leading research and practice at
                building, neighbourhood, and city levels. It deftly analyses how
@@ -7020,7 +7018,9 @@
                will influence the built environment of the future. The book
                covers a broad spectrum of interests across the scales of
                buildings, communities and cities, including how professional
-               practice will need to adapt to these trends.},
+               practice will need to adapt to these trends. The broader context
+               is provided by an analysis of emergent business models and the
+               changing requirements for expert advice from clients.},
   url       = {http://dx.doi.org/10.1002/9781119063834},
   keywords  = {RWL-8},
   language  = {en}
