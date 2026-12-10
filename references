@@ -79166,3 +79166,23 @@
   url          = {http://dx.doi.org/10.1080/20450249.2018.1477473},
   keywords     = {RWL-9}
 }
+
+@ARTICLE{Modigliani1963-pa,
+  title        = {Corporate Income Taxes and the Cost of Capital: A Correction},
+  author       = {Modigliani, Franco and Miller, Merton H},
+  journaltitle = {The American economic review},
+  publisher    = {The American Economic Association},
+  location     = {Menasha, Wis},
+  volume       = {53},
+  issue        = {3},
+  pages        = {433--443},
+  date         = {1963},
+  issn         = {0002-8282},
+  abstract     = {The purpose of this communication is to correct an error in
+                  our paper "The Cost of Capital, Corporation Finance and the
+                  Theory of Investment" (this Review, June 1958).},
+  keywords     = {Capital ; Capital costs ; Capital investments ; Communications
+                  ; Economics ; Financial leverage ; Income tax ; Investments ;
+                  Stocks ; Taxation;RWL-9},
+  language     = {eng}
+}
