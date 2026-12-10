@@ -79141,7 +79141,8 @@
   language     = {en}
 }
 
-@ONLINE{UnknownUnknown-ki,
+@ARTICLE{ModiglianiUnknown-eh,
+  author   = {Modigliani, Franco and Miller, Merton H},
   url      = {http://www.jstor.org/stable/1809766},
   urldate  = {2026-12-10},
   keywords = {RWL-9}
