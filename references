@@ -31753,6 +31753,20 @@
                  demand;Labor;git-lit;AEC}
 }
 
+@INBOOK{Young2006-pt,
+  title     = {Conceptualising Vocational Knowledge: Some Theoretical
+               Considerations},
+  author    = {Young, Michael F D},
+  editor    = {Young, Michael F D and Gamble, Jeanne},
+  booktitle = {Knowledge, curriculum and qualifications for South African
+               Further Education},
+  publisher = {HSRC Press},
+  location  = {Cape Town, South Africa},
+  pages     = {104--124},
+  date      = {2006},
+  isbn      = {9780796921543}
+}
+
 @ARTICLE{Sylte2020-oo,
   title        = {Predicting the future competence needs in working life:
                   Didactical implications for {VET}},
