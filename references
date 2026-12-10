@@ -79141,13 +79141,6 @@
   language     = {en}
 }
 
-@ARTICLE{ModiglianiUnknown-eh,
-  author   = {Modigliani, Franco and Miller, Merton H},
-  url      = {http://www.jstor.org/stable/1809766},
-  urldate  = {2026-12-10},
-  keywords = {RWL-9}
-}
-
 @ARTICLE{Rogers2018-fj,
   title        = {Not-so-sudden death: How Carillion disguised its ailing
                   finances just enough},
@@ -79219,4 +79212,29 @@
   url          = {http://dx.doi.org/10.1080/00036846.2019.1696939},
   keywords     = {RWL-9},
   language     = {en}
+}
+
+@ARTICLE{Modigliani1958-sk,
+  title        = {Corporate Income Taxes and the Cost of Capital},
+  author       = {Modigliani, Franco and Miller, Merton H},
+  journaltitle = {American Economic Review},
+  volume       = {48},
+  issue        = {3},
+  pages        = {261--297},
+  date         = {1958},
+  issn         = {0002-8282,1944-7981},
+  abstract     = {What is the "cost of capital" to a firm in a world in which
+                  funds are used to acquire assets whose yields are uncertain;
+                  and in which capital can be obtained by many different media,
+                  ranging from pure debt instruments, representing money-fixed
+                  claims, to pure equity issues, giving holders only the right
+                  to a pro-rata share in the uncertain venture? This question
+                  has vexed at least three classes of economists: (1) the
+                  corporation finance specialist concerned with the techniques
+                  of financing firms so as to ensure their survival and growth;
+                  (2) the managerial economist concerned with capital budgeting;
+                  and (3) the economic theorist concerned with explaining
+                  investment behavior at both the micro and macro levels.},
+  url          = {http://www.jstor.org/stable/1809766},
+  keywords     = {RWL-9}
 }
