@@ -79057,3 +79057,11 @@
   url          = {http://dx.doi.org/10.1080/1474846032000098473},
   language     = {en}
 }
+
+@BOOK{Durkheim1893-ut,
+  title      = {The Division of Labour in Society},
+  author     = {Durkheim, David Émile},
+  translator = {Halls, W D},
+  date       = {1893},
+  origtitle  = {De la division du travail social}
+}
