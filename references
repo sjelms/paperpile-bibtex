@@ -79326,6 +79326,17 @@
   keywords    = {RWL-8;EoC-Further}
 }
 
+@INBOOK{Unknown2009-oo,
+  title     = {Automating Decisions},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0010},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0010},
+  keywords  = {Streetlights-Shadows}
+}
+
 @BOOK{Klein2009-mn,
   title     = {Streetlights and Shadows: Searching for the Keys to Adaptive
                Decision Making},
@@ -79441,5 +79452,38 @@
   doi       = {10.7551/mitpress/8369.003.0009},
   isbn      = {9780262259019},
   url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0009},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-uf,
+  title     = {More Is Less},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0012},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0012},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-oj,
+  title     = {When Patience Is a Vice},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0013},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0013},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-ix,
+  title     = {The Limits of Feedback},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0014},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0014},
   keywords  = {Streetlights-Shadows}
 }
