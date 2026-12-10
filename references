@@ -79328,7 +79328,9 @@
 
 @INBOOK{Unknown2009-oo,
   title     = {Automating Decisions},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0010},
@@ -79380,7 +79382,9 @@
 
 @INBOOK{Unknown2009-ku,
   title     = {Ten surprises about how we handle ambiguous situations},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0002},
@@ -79391,7 +79395,9 @@
 
 @INBOOK{Unknown2009-zd,
   title     = {A Passion for Procedures},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0004},
@@ -79402,7 +79408,9 @@
 
 @INBOOK{Unknown2009-tq,
   title     = {Seeing the Invisible},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0005},
@@ -79413,7 +79421,9 @@
 
 @INBOOK{Unknown2009-qb,
   title     = {How biased is our thinking?},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0006},
@@ -79424,7 +79434,9 @@
 
 @INBOOK{Unknown2009-at,
   title     = {Intuition versus Analysis},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0007},
@@ -79435,7 +79447,9 @@
 
 @INBOOK{Unknown2009-ua,
   title     = {Blending intuition and analysis to make rapid decisions},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0008},
@@ -79446,7 +79460,9 @@
 
 @INBOOK{Unknown2009-ar,
   title     = {Experts and Errors},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0009},
@@ -79457,7 +79473,9 @@
 
 @INBOOK{Unknown2009-uf,
   title     = {More Is Less},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0012},
@@ -79468,7 +79486,9 @@
 
 @INBOOK{Unknown2009-oj,
   title     = {When Patience Is a Vice},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0013},
@@ -79479,7 +79499,9 @@
 
 @INBOOK{Unknown2009-ix,
   title     = {The Limits of Feedback},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0014},
@@ -79490,7 +79512,9 @@
 
 @INBOOK{Unknown2009-xk,
   title     = {Correcting the Dots},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0015},
@@ -79501,7 +79525,9 @@
 
 @INBOOK{Unknown2009-qt,
   title     = {Do we think like computers?},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0016},
@@ -79512,7 +79538,9 @@
 
 @INBOOK{Unknown2009-uu,
   title     = {Moving Targets},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0018},
@@ -79523,7 +79551,9 @@
 
 @INBOOK{Unknown2009-xz,
   title     = {The risks of risk management},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0019},
@@ -79534,7 +79564,9 @@
 
 @INBOOK{Unknown2009-nf,
   title     = {The Cognitive Wavelength},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0020},
@@ -79545,7 +79577,9 @@
 
 @INBOOK{Unknown2009-jm,
   title     = {Unlearning},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0021},
@@ -79556,7 +79590,9 @@
 
 @INBOOK{Unknown2009-zs,
   title     = {Reclaiming our minds},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0023},
@@ -79567,7 +79603,9 @@
 
 @INBOOK{Unknown2009-bh,
   title     = {Getting Found},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0024},
@@ -79578,7 +79616,9 @@
 
 @INBOOK{Unknown2009-va,
   title     = {Acknowledgments},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0025},
@@ -79589,7 +79629,9 @@
 
 @INBOOK{Unknown2009-nj,
   title     = {Notes},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0026},
@@ -79600,7 +79642,9 @@
 
 @INBOOK{Unknown2009-dd,
   title     = {Bibliography},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0027},
@@ -79611,7 +79655,9 @@
 
 @INBOOK{Unknown2009-ml,
   title     = {Index},
-  booktitle = {Streetlights and Shadows},
+  author    = {Klein, Gary A},
+  booktitle = {Streetlights and Shadows: Searching for the Keys to Adaptive
+               Decision Making},
   publisher = {The MIT Press},
   date      = {2009},
   doi       = {10.7551/mitpress/8369.003.0028},
