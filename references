@@ -23916,6 +23916,34 @@
                   Git;llm-wiki-workflow;Marx\_Labor;Research Methods;git-lit;UCL}
 }
 
+@ARTICLE{Myers2005-jt,
+  title        = {A review of construction companies' attitudes to
+                  sustainability},
+  author       = {Myers, Danny},
+  journaltitle = {Construction Management and Economics},
+  publisher    = {Informa UK Limited},
+  volume       = {23},
+  issue        = {8},
+  pages        = {781--785},
+  date         = {2005-10},
+  doi          = {10.1080/01446190500184360},
+  issn         = {0144-6193,1466-433X},
+  abstract     = {In the last decade several initiatives have been taken to
+                  encourage the construction industry to support the agenda of
+                  sustainable development. On the basis of public disclosures
+                  made by companies listed on the UK Stock Exchange this paper
+                  reviews current attitudes to sustainability and corporate
+                  social responsibility. The findings suggest that very few of
+                  the major companies positively embrace these ideas. It is
+                  subsequently argued that the fragmented and diverse nature of
+                  the industry further complicates the transition towards
+                  sustainable construction. The conclusion is that even though
+                  the construction industry has its own sustainability agenda,
+                  relatively few companies have changed their business paradigm.},
+  url          = {http://dx.doi.org/10.1080/01446190500184360},
+  keywords     = {RWL-8}
+}
+
 @ARTICLE{Ive2007-cw,
   title        = {The Principle of Inconsistent Trinity in the Selection of
                   Procurement Systems in Construction},
