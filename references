@@ -1386,6 +1386,16 @@
   language     = {en}
 }
 
+@BOOK{Bernstein2000-ry,
+  title     = {Pedagogy, symbolic control, and identity},
+  author    = {Bernstein, Basil},
+  publisher = {Rowman \& Littlefield},
+  date      = {2000-05-30},
+  pagetotal = {256},
+  isbn      = {9781461636205},
+  series    = {Critical Perspectives Series: A Book Series Dedicated to Pau}
+}
+
 @BOOK{Frey2019-yf,
   title     = {The Technology Trap: Capital, Labor, and Power in the Age of
                Automation},
