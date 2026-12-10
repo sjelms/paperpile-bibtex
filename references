@@ -79388,3 +79388,58 @@
   url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0004},
   keywords  = {Streetlights-Shadows}
 }
+
+@INBOOK{Unknown2009-tq,
+  title     = {Seeing the Invisible},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0005},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0005},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-qb,
+  title     = {How biased is our thinking?},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0006},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0006},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-at,
+  title     = {Intuition versus Analysis},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0007},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0007},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-ua,
+  title     = {Blending intuition and analysis to make rapid decisions},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0008},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0008},
+  keywords  = {Streetlights-Shadows}
+}
+
+@INBOOK{Unknown2009-ar,
+  title     = {Experts and Errors},
+  booktitle = {Streetlights and Shadows},
+  publisher = {The MIT Press},
+  date      = {2009},
+  doi       = {10.7551/mitpress/8369.003.0009},
+  isbn      = {9780262259019},
+  url       = {http://dx.doi.org/10.7551/mitpress/8369.003.0009},
+  keywords  = {Streetlights-Shadows}
+}
