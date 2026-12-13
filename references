@@ -312,7 +312,8 @@
                enacted.},
   chapter   = {4},
   url       = {http://dx.doi.org/10.4324/9781003519416-6},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child)},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -354,6 +355,43 @@
   keywords  = {EPubs Books;VET-TVET;\_BibTex to MD
                Git;Learning-Through-Work-Billett2026-ex;ePub;Workplace
                Learning;VET;Knowledge - Skill Acquisition;git-lit;Book (parent)},
+  language  = {en}
+}
+
+@INBOOK{Billett2026-at,
+  title     = {Being innovative},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {79--98},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-7},
+  isbn      = {9781003519416},
+  abstract  = {Workplace innovations are increasingly necessary for both private
+               and public sector enterprises as they respond to changes in the
+               requirements for the goods and services they generate. This
+               chapter discusses the reciprocal processes of learning and
+               innovations in workplaces that can, potentially, provide positive
+               outcomes for both enterprises that employ and the employees who
+               work within them. It does this by drawing upon recent
+               investigations of work-related innovations that have monitored
+               and mapped the reciprocal processes of change and learning in
+               workplaces and the alignments between these processes. It
+               advances and delineates three zones of development that arise
+               from different types of changes or innovations in workplaces and
+               the diverse kinds and qualities of learning potentials that these
+               zones afford workers. That development arises from different
+               sorts and levels of engagement in identifying, initiating,
+               enacting and monitoring innovations in and through work. In this
+               way, this chapter addresses not only the personal consequences of
+               learning through work but also their potential societal
+               contributions through bringing about change in how social
+               organisations and institutions are enacted.},
+  chapter   = {5},
+  url       = {http://dx.doi.org/10.4324/9781003519416-7},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -411,6 +449,41 @@
   url          = {http://dx.doi.org/10.1108/sasbe-08-2024-0337},
   keywords     = {AEC;Skill demand},
   language     = {en}
+}
+
+@INBOOK{Billett2026-jg,
+  title     = {Practice pedagogies},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {119--137},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-10},
+  isbn      = {9781003519416},
+  abstract  = {This chapter describes and discusses practice pedagogies that can
+               enrich and augment learning arising from experiences in work
+               settings. The knowledge required to be learnt for occupational
+               competence and workplace performance may need to be guided and
+               supported by more experienced or expert co-workers who possess
+               the capacities that others need to learn. This can occur through
+               practices such as close guidance, modelling, coaching and
+               mentoring. These practices also include observation of practice
+               and half-worked tasks, engagement with artefacts, the use of
+               mnemonics and engagement in work activities where cases are
+               presented and discussed and evaluations are permitted, which are
+               referred to as pedagogically rich work activities. It is these
+               kinds of activities that are held to promote access to,
+               construction of, and indexation of the kinds of knowledge that
+               are learnt and can be recalled through these experiences.
+               Consequently, this chapter sets out the range of practice
+               pedagogies and indicates the kinds of learning they are likely to
+               develop and the means by which this occurs.},
+  chapter   = {7},
+  url       = {http://dx.doi.org/10.4324/9781003519416-10},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
+  language  = {en}
 }
 
 @INBOOK{Bock2015-am,
@@ -1022,6 +1095,44 @@
   url       = {https://curt.org/2021/12/13/looking-ahead-preparing-your-workforce-for-2022/},
   keywords  = {\_BibTex to MD Git;Labor;AEC;\_In
                Readwise;Reader\_Obsidian;git-lit},
+  language  = {en}
+}
+
+@INBOOK{Billett2026-sc,
+  title     = {Learning through work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {3--23},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-2},
+  isbn      = {9781003519416},
+  abstract  = {It is important to elaborate the reasons for the growing and
+               global interest in learning through work activities and
+               interactions to understand that learning, and how best it can be
+               directed toward meeting a range of personal, community and
+               societal purposes. This opening chapter lists and discusses what
+               constitutes these purposes in terms of the requirements of
+               learning processes, educative support, and desired outcomes. The
+               discussion establishes bases for appraising these processes and
+               outcomes and how they might be optimised in and through work
+               activities and interactions, which are then addressed in later
+               chapters. For such an appraisal, it is also necessary to
+               understand the kinds of knowledge that need to be learnt through
+               experiences in work settings and the degree by which curriculum
+               and pedagogic practices can secure the kinds of knowledge
+               required for effective work performance. Hence, an overview of
+               these forms of knowledge is provided to establish the kinds of
+               learning to be secured through those experiences in work
+               settings. In sum, the principal concerns and focus here are about
+               how these cultural, historical and situationally derived
+               practices that comprise occupations can be learnt, and in whose
+               interests this learning occurs.},
+  chapter   = {1},
+  url       = {http://dx.doi.org/10.4324/9781003519416-2},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3090,7 +3201,8 @@
                transformed by new circumstances.},
   chapter   = {9},
   url       = {http://dx.doi.org/10.4324/9781003519416-12},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3364,79 +3476,6 @@
   language     = {en}
 }
 
-@INBOOK{Billett2026-sc,
-  title     = {Learning through work},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {3--23},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-2},
-  isbn      = {9781003519416},
-  abstract  = {It is important to elaborate the reasons for the growing and
-               global interest in learning through work activities and
-               interactions to understand that learning, and how best it can be
-               directed toward meeting a range of personal, community and
-               societal purposes. This opening chapter lists and discusses what
-               constitutes these purposes in terms of the requirements of
-               learning processes, educative support, and desired outcomes. The
-               discussion establishes bases for appraising these processes and
-               outcomes and how they might be optimised in and through work
-               activities and interactions, which are then addressed in later
-               chapters. For such an appraisal, it is also necessary to
-               understand the kinds of knowledge that need to be learnt through
-               experiences in work settings and the degree by which curriculum
-               and pedagogic practices can secure the kinds of knowledge
-               required for effective work performance. Hence, an overview of
-               these forms of knowledge is provided to establish the kinds of
-               learning to be secured through those experiences in work
-               settings. In sum, the principal concerns and focus here are about
-               how these cultural, historical and situationally derived
-               practices that comprise occupations can be learnt, and in whose
-               interests this learning occurs.},
-  chapter   = {1},
-  url       = {http://dx.doi.org/10.4324/9781003519416-2},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
-  language  = {en}
-}
-
-@INBOOK{Billett2026-at,
-  title     = {Being innovative},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {79--98},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-7},
-  isbn      = {9781003519416},
-  abstract  = {Workplace innovations are increasingly necessary for both private
-               and public sector enterprises as they respond to changes in the
-               requirements for the goods and services they generate. This
-               chapter discusses the reciprocal processes of learning and
-               innovations in workplaces that can, potentially, provide positive
-               outcomes for both enterprises that employ and the employees who
-               work within them. It does this by drawing upon recent
-               investigations of work-related innovations that have monitored
-               and mapped the reciprocal processes of change and learning in
-               workplaces and the alignments between these processes. It
-               advances and delineates three zones of development that arise
-               from different types of changes or innovations in workplaces and
-               the diverse kinds and qualities of learning potentials that these
-               zones afford workers. That development arises from different
-               sorts and levels of engagement in identifying, initiating,
-               enacting and monitoring innovations in and through work. In this
-               way, this chapter addresses not only the personal consequences of
-               learning through work but also their potential societal
-               contributions through bringing about change in how social
-               organisations and institutions are enacted.},
-  chapter   = {5},
-  url       = {http://dx.doi.org/10.4324/9781003519416-7},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
-  language  = {en}
-}
-
 @BOOK{Burtt1926-ns,
   title     = {Principles of Employment Psychology},
   author    = {Burtt, Harold Ernest},
@@ -3626,7 +3665,8 @@
                ability to innovate.},
   chapter   = {8},
   url       = {http://dx.doi.org/10.4324/9781003519416-11},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3658,7 +3698,8 @@
                needs of those societies.},
   chapter   = {2},
   url       = {http://dx.doi.org/10.4324/9781003519416-3},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3696,7 +3737,8 @@
                interventions and curriculum concepts and precepts.},
   chapter   = {6},
   url       = {http://dx.doi.org/10.4324/9781003519416-9},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3735,7 +3777,8 @@
                and construction.},
   chapter   = {3},
   url       = {http://dx.doi.org/10.4324/9781003519416-5},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
+  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
+               Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -35189,40 +35232,6 @@
   url          = {http://dx.doi.org/10.1371/journal.pone.0325726},
   keywords     = {PhD Support and Training},
   language     = {en}
-}
-
-@INBOOK{Billett2026-jg,
-  title     = {Practice pedagogies},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {119--137},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-10},
-  isbn      = {9781003519416},
-  abstract  = {This chapter describes and discusses practice pedagogies that can
-               enrich and augment learning arising from experiences in work
-               settings. The knowledge required to be learnt for occupational
-               competence and workplace performance may need to be guided and
-               supported by more experienced or expert co-workers who possess
-               the capacities that others need to learn. This can occur through
-               practices such as close guidance, modelling, coaching and
-               mentoring. These practices also include observation of practice
-               and half-worked tasks, engagement with artefacts, the use of
-               mnemonics and engagement in work activities where cases are
-               presented and discussed and evaluations are permitted, which are
-               referred to as pedagogically rich work activities. It is these
-               kinds of activities that are held to promote access to,
-               construction of, and indexation of the kinds of knowledge that
-               are learnt and can be recalled through these experiences.
-               Consequently, this chapter sets out the range of practice
-               pedagogies and indicates the kinds of learning they are likely to
-               develop and the means by which this occurs.},
-  chapter   = {7},
-  url       = {http://dx.doi.org/10.4324/9781003519416-10},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
-  language  = {en}
 }
 
 @ARTICLE{De_Jong2013-st,
