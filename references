@@ -3400,13 +3400,14 @@
   language  = {en}
 }
 
-@INBOOK{Billett2025-qm,
+@INBOOK{Billett2026-at,
   title     = {Being innovative},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {79--98},
+  date      = {2026},
   doi       = {10.4324/9781003519416-7},
   isbn      = {9781003519416},
   abstract  = {Workplace innovations are increasingly necessary for both private
@@ -3697,13 +3698,14 @@
   language  = {en}
 }
 
-@INBOOK{Billett2025-pp,
+@INBOOK{Billett2026-wv,
   title     = {Learning through work},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {43--60},
+  date      = {2026},
   doi       = {10.4324/9781003519416-5},
   isbn      = {9781003519416},
   abstract  = {This chapter offers an explanatory account of the processes of
