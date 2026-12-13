@@ -3054,13 +3054,14 @@
   keywords    = {\_BibTex to MD Git;Economics;git-lit}
 }
 
-@INBOOK{Billett2025-uc,
+@INBOOK{Billett2026-yr,
   title     = {Prospects for learning through work},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {157--174},
+  date      = {2026},
   doi       = {10.4324/9781003519416-12},
   isbn      = {9781003519416},
   abstract  = {The final chapter considers what might be the prospects for,
