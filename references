@@ -33850,6 +33850,28 @@
   keywords  = {\_BibTex to MD Git;EPubs Books;AEC;RNIB;ePub;git-lit}
 }
 
+@BOOK{Dewey1946-it,
+  title     = {Problems of Men},
+  author    = {Dewey, John},
+  publisher = {Greenwood Press},
+  location  = {New York},
+  date      = {1946},
+  abstract  = {This work was originally written, not as a book, but as
+               individual articles, each complete in itself, for a wide range of
+               journals and magazines from the Journal of Philosophy to The
+               Rotarian. Few readers except reviewers and devotees of Dewey's
+               philosophy in its entirety will have the persistence to read the
+               whole book. The chapters on education will be of interest to the
+               general reader, dealing as they do with a vigorous defense of
+               democracy and the experimental method against all forms of
+               external authority, whether these are based on classical
+               tradition, medieval supernaturalism, or present-day demands for
+               “a moratorium on science.” On the other hand, all the chapters of
+               Part III, except one, are from The Journal of Philosophy; and
+               they consist largely of technical philosophical arguments of
+               interest mostly to other technical philosophers.}
+}
+
 @INBOOK{Stevenson2003-ad,
   title     = {Expertise for the Workplace},
   author    = {Stevenson, John C},
@@ -33938,14 +33960,6 @@
   keywords  = {Learning-In-Workplace-Billett2001-nj;\_BibTex to MD Git;Book
                (child);ePub;git-lit;Knowledge - Skill Acquisition;VET;Workplace
                Learning}
-}
-
-@BOOK{Dewey1946-it,
-  title     = {Problems of Men},
-  author    = {Dewey, John},
-  publisher = {Greenwood Press},
-  location  = {New York},
-  date      = {1946}
 }
 
 @ARTICLE{Vandenberg1988-eq,
