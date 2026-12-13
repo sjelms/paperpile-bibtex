@@ -46416,6 +46416,18 @@
   keywords    = {Construction 4-0;\_BibTex to MD Git;Seed-Pending;AEC;git-lit}
 }
 
+@ARTICLE{Vandenberg1988-eq,
+  title        = {Knowledge in Schooling},
+  author       = {Vandenberg, Donald},
+  journaltitle = {Phenomenology + Pedagogy},
+  publisher    = {University of Alberta Libraries},
+  pages        = {63--78},
+  date         = {1988-01-01},
+  doi          = {10.29173/pandp15075},
+  issn         = {0820-9189},
+  url          = {http://dx.doi.org/10.29173/pandp15075}
+}
+
 @INPROCEEDINGS{Li2020-hx,
   title      = {Exploration on the cultivation of prefabricated interior
                 decoration technical talents based on mode of integration of
