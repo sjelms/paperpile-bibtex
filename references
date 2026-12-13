@@ -3364,13 +3364,14 @@
   language     = {en}
 }
 
-@INBOOK{Billett2025-uy,
+@INBOOK{Billett2026-sc,
   title     = {Learning through work},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {3--23},
+  date      = {2026},
   doi       = {10.4324/9781003519416-2},
   isbn      = {9781003519416},
   abstract  = {It is important to elaborate the reasons for the growing and
@@ -3629,13 +3630,14 @@
   language  = {en}
 }
 
-@INBOOK{Billett2025-ay,
+@INBOOK{Billett2026-ix,
   title     = {Occupations, occupational knowledge and its learning},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {24--40},
+  date      = {2026},
   doi       = {10.4324/9781003519416-3},
   isbn      = {9781003519416},
   abstract  = {Discussed here are the origins of the need for specific
