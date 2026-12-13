@@ -52147,8 +52147,23 @@
                education courses.},
   url       = {https://doi.org/10.4324/9781003519416},
   keywords  = {EPubs Books;VET-TVET;\_BibTex to MD
-               Git;Learning-Through-Work;ePub;Workplace Learning;VET;Knowledge -
-               Skill Acquisition;git-lit},
+               Git;Learning-Through-Work-Billett2026-ex;ePub;Workplace
+               Learning;VET;Knowledge - Skill Acquisition;git-lit},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-ro,
+  title     = {Occupations, situations and knowledge required for work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {61--78},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-6},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-6},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
   language  = {en}
 }
 
