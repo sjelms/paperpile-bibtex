@@ -3563,6 +3563,44 @@
   url          = {http://dx.doi.org/10.13001/jwcs.v8i2.8399}
 }
 
+@INBOOK{Billett2025-sl,
+  title     = {Personal (epistemological) practices at work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {138--156},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-11},
+  isbn      = {9781003519416},
+  abstract  = {This chapter describes and discusses what constitutes the kinds
+               of personal practices that are central to effective learning in
+               and through work, including those central to extending what
+               individuals know, can do and value to contribute to workplace
+               innovations. Beyond the experiences afforded to individuals that
+               comprise the practice curriculum and support and guidance
+               provided through practice pedagogies, effective learning is
+               ultimately premised on how individuals come to engage with these
+               affordances. This comprises a duality between what is afforded to
+               these individuals and what they know, can do and value, and how
+               these are exercised through their agency and intentionality,
+               mediating what they learn. So, these personal practices or
+               epistemologies are central to the processes, efficacy and
+               outcomes of learning through work. Central here is that it is
+               people who are meaning-makers, and this is exercised through
+               processes such as mimesis or mimetic learning, that is, learning
+               through observation, imitation and practice, which stands as the
+               process through which much of human learning has occurred across
+               the history of our species. In this chapter, a range of these
+               personal practices are described, as are their characteristics
+               and means by which they contribute to individuals’ learning and
+               ability to innovate.},
+  chapter   = {8},
+  url       = {http://dx.doi.org/10.4324/9781003519416-11},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
 @INBOOK{Billett2025-ay,
   title     = {Occupations, occupational knowledge and its learning},
   author    = {Billett, Stephen},
@@ -3589,21 +3627,6 @@
   doi       = {10.4324/9781003519416-2},
   isbn      = {9781003519416},
   url       = {http://dx.doi.org/10.4324/9781003519416-2},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
-  language  = {en}
-}
-
-@INBOOK{Billett2025-sl,
-  title     = {Personal (epistemological) practices at work},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {138--156},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-11},
-  isbn      = {9781003519416},
-  url       = {http://dx.doi.org/10.4324/9781003519416-11},
   keywords  = {Learning-Through-Work-Billett2026-ex},
   language  = {en}
 }
