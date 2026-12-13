@@ -38609,6 +38609,21 @@
   language     = {en}
 }
 
+@ARTICLE{Martin1981-bf,
+  title        = {Chapter {III}: Needed: A new paradigm for liberal education},
+  author       = {Martin, Jane Roland},
+  journaltitle = {Teachers College Record (1970)},
+  publisher    = {SAGE Publications},
+  volume       = {82},
+  issue        = {5},
+  pages        = {37--60},
+  date         = {1981-04},
+  doi          = {10.1177/016146818108200503},
+  issn         = {0161-4681,1467-9620},
+  url          = {http://dx.doi.org/10.1177/016146818108200503},
+  language     = {en}
+}
+
 @ARTICLE{Basham2016-rl,
   title        = {An operationalized understanding of personalized learning},
   author       = {Basham, James D and Hall, Tracey E and Carter, Jr, Richard A
