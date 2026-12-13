@@ -3590,13 +3590,14 @@
   url          = {http://dx.doi.org/10.13001/jwcs.v8i2.8399}
 }
 
-@INBOOK{Billett2025-sl,
+@INBOOK{Billett2026-hs,
   title     = {Personal (epistemological) practices at work},
   author    = {Billett, Stephen},
   booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
   publisher = {Routledge},
   location  = {London},
   pages     = {138--156},
+  date      = {2026},
   doi       = {10.4324/9781003519416-11},
   isbn      = {9781003519416},
   abstract  = {This chapter describes and discusses what constitutes the kinds
