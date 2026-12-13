@@ -312,8 +312,8 @@
                enacted.},
   chapter   = {4},
   url       = {http://dx.doi.org/10.4324/9781003519416-6},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -358,6 +358,39 @@
   language  = {en}
 }
 
+@INBOOK{Billett2026-ix,
+  title     = {Occupations, occupational knowledge and its learning},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {24--40},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-3},
+  isbn      = {9781003519416},
+  abstract  = {Discussed here are the origins of the need for specific
+               occupations, qualities of occupational capacities and
+               occupationally specific knowledge to be learnt and how the
+               processes of their learning have evolved across cultures,
+               continents and time. More than being a historical treatise, the
+               aim is to redress the privileging of the learning that arises
+               through hybrid institutions (i.e., schools, colleges,
+               universities) and teaching over that arising through the
+               circumstances of practice. It seeks to offer a more informed,
+               legitimating and worthy role for learning through work within the
+               public, policy and scientific discourse. Part of this redress is
+               challenging assumptions about the standing of those occupations.
+               Whilst valued and important, across human history, many
+               occupations learnt through practice have been deemed to have low
+               societal esteem, even when they are central to realising the
+               needs of those societies.},
+  chapter   = {2},
+  url       = {http://dx.doi.org/10.4324/9781003519416-3},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
+  language  = {en}
+}
+
 @INBOOK{Billett2026-at,
   title     = {Being innovative},
   author    = {Billett, Stephen},
@@ -390,8 +423,8 @@
                organisations and institutions are enacted.},
   chapter   = {5},
   url       = {http://dx.doi.org/10.4324/9781003519416-7},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -481,8 +514,8 @@
                develop and the means by which this occurs.},
   chapter   = {7},
   url       = {http://dx.doi.org/10.4324/9781003519416-10},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -1131,8 +1164,8 @@
                interests this learning occurs.},
   chapter   = {1},
   url       = {http://dx.doi.org/10.4324/9781003519416-2},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3201,8 +3234,8 @@
                transformed by new circumstances.},
   chapter   = {9},
   url       = {http://dx.doi.org/10.4324/9781003519416-12},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3665,41 +3698,8 @@
                ability to innovate.},
   chapter   = {8},
   url       = {http://dx.doi.org/10.4324/9781003519416-11},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
-  language  = {en}
-}
-
-@INBOOK{Billett2026-ix,
-  title     = {Occupations, occupational knowledge and its learning},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {24--40},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-3},
-  isbn      = {9781003519416},
-  abstract  = {Discussed here are the origins of the need for specific
-               occupations, qualities of occupational capacities and
-               occupationally specific knowledge to be learnt and how the
-               processes of their learning have evolved across cultures,
-               continents and time. More than being a historical treatise, the
-               aim is to redress the privileging of the learning that arises
-               through hybrid institutions (i.e., schools, colleges,
-               universities) and teaching over that arising through the
-               circumstances of practice. It seeks to offer a more informed,
-               legitimating and worthy role for learning through work within the
-               public, policy and scientific discourse. Part of this redress is
-               challenging assumptions about the standing of those occupations.
-               Whilst valued and important, across human history, many
-               occupations learnt through practice have been deemed to have low
-               societal esteem, even when they are central to realising the
-               needs of those societies.},
-  chapter   = {2},
-  url       = {http://dx.doi.org/10.4324/9781003519416-3},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3737,8 +3737,8 @@
                interventions and curriculum concepts and precepts.},
   chapter   = {6},
   url       = {http://dx.doi.org/10.4324/9781003519416-9},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
@@ -3777,8 +3777,8 @@
                and construction.},
   chapter   = {3},
   url       = {http://dx.doi.org/10.4324/9781003519416-5},
-  keywords  = {Learning-Through-Work-Billett2026-ex;Book (child);VET;Workplace
-               Learning;git-lit;ePub},
+  keywords  = {Learning-Through-Work-Billett2026-ex;\_BibTex to MD Git;Book
+               (child);VET;Workplace Learning;git-lit;ePub},
   language  = {en}
 }
 
