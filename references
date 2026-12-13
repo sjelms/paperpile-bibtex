@@ -3053,21 +3053,6 @@
   keywords    = {\_BibTex to MD Git;Economics;git-lit}
 }
 
-@INBOOK{Billett2025-lw,
-  title     = {Practice pedagogies},
-  author    = {Billett, Stephen},
-  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
-  publisher = {Routledge},
-  location  = {London},
-  pages     = {119--137},
-  date      = {2026},
-  doi       = {10.4324/9781003519416-10},
-  isbn      = {9781003519416},
-  url       = {http://dx.doi.org/10.4324/9781003519416-10},
-  keywords  = {Learning-Through-Work-Billett2026-ex},
-  language  = {en}
-}
-
 @INBOOK{Billett2025-zs,
   title     = {Practice curriculum},
   author    = {Billett, Stephen},
@@ -35096,6 +35081,40 @@
   url          = {http://dx.doi.org/10.1371/journal.pone.0325726},
   keywords     = {PhD Support and Training},
   language     = {en}
+}
+
+@INBOOK{Billett2025-lw,
+  title     = {Practice pedagogies},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work: Practices, Purposes, and Outcomes},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {119--137},
+  date      = {2026},
+  doi       = {10.4324/9781003519416-10},
+  isbn      = {9781003519416},
+  abstract  = {This chapter describes and discusses practice pedagogies that can
+               enrich and augment learning arising from experiences in work
+               settings. The knowledge required to be learnt for occupational
+               competence and workplace performance may need to be guided and
+               supported by more experienced or expert co-workers who possess
+               the capacities that others need to learn. This can occur through
+               practices such as close guidance, modelling, coaching and
+               mentoring. These practices also include observation of practice
+               and half-worked tasks, engagement with artefacts, the use of
+               mnemonics and engagement in work activities where cases are
+               presented and discussed and evaluations are permitted, which are
+               referred to as pedagogically rich work activities. It is these
+               kinds of activities that are held to promote access to,
+               construction of, and indexation of the kinds of knowledge that
+               are learnt and can be recalled through these experiences.
+               Consequently, this chapter sets out the range of practice
+               pedagogies and indicates the kinds of learning they are likely to
+               develop and the means by which this occurs.},
+  chapter   = {7},
+  url       = {http://dx.doi.org/10.4324/9781003519416-10},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
 }
 
 @ARTICLE{De_Jong2013-st,
