@@ -77669,6 +77669,19 @@
                Education;git-lit}
 }
 
+@INBOOK{Billett2020-vt,
+  title     = {Expertise at work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning in the workplace},
+  publisher = {Routledge},
+  pages     = {41--66},
+  date      = {2020-07-16},
+  doi       = {10.4324/9781003116318-4},
+  isbn      = {9781003116318},
+  url       = {http://dx.doi.org/10.4324/9781003116318-4},
+  keywords  = {Learning-In-Workplace-Billett2001-nj}
+}
+
 @ARTICLE{Aven2013-nf,
   title        = {On the Meaning of a Black Swan in a Risk Context},
   author       = {Aven, Terje},
