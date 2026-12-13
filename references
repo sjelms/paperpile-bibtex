@@ -33882,6 +33882,11 @@
                Skill Acquisition;VET;Workplace Learning;Book (child)}
 }
 
+@ONLINE{UnknownUnknown-rr,
+  url     = {https://www.jstor.org/stable/42742166},
+  urldate = {2026-12-13}
+}
+
 @INBOOK{Billett2001-oi,
   title     = {Expertise at Work},
   author    = {Billett, Stephen},
