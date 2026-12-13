@@ -208,6 +208,40 @@
   language     = {en}
 }
 
+@ARTICLE{Higgins2005-au,
+  title        = {Dewey’s conception of vocation: existential, aesthetic, and
+                  educational implications for teachers},
+  author       = {Higgins, Christopher},
+  journaltitle = {Journal of Curriculum Studies},
+  publisher    = {Informa UK Limited},
+  volume       = {37},
+  issue        = {4},
+  pages        = {441--464},
+  date         = {2005-07},
+  doi          = {10.1080/00220270500048502},
+  issn         = {0022-0272,1366-5839},
+  abstract     = {I offer a close reconstruction of John Dewey’s account of
+                  vocation in Democracy and Education, bringing out the
+                  existential and aesthetic dimensions of Dewey’s idea that
+                  vocations constitute perceptual environments for their
+                  practitioners. Although Dewey offers this idea to teachers
+                  only as an insight about student development, I contend that
+                  its most powerful educational implication concerns the growth
+                  of teachers. Picking up where Dewey left off, I investigate to
+                  what extent teaching constitutes an educative environment for
+                  teachers. I conclude that, while the environment of teaching
+                  is an exceedingly rich one, the basic working conditions of
+                  teachers and the ethos of education often frustrate their
+                  attempts to interact with this environment. I conclude with a
+                  critique of some of the forces that narrow the range of what
+                  teachers notice, feel, and learn in the course of their work.},
+  url          = {http://dx.doi.org/10.1080/00220270500048502},
+  note         = {See [[@Billett2026-br]]},
+  keywords     = {\_BibTex to MD Git;Education;Philosophy of
+                  Education;VET;git-lit},
+  language     = {en}
+}
+
 @INBOOK{Bock2015-ef,
   title     = {The Structure of this Volume},
   author    = {Bock, Thomas and Linner, Thomas},
@@ -33814,39 +33848,6 @@
                ideas and techniques can be applied to other projects. The book
                is organised by building type for quick and easy reference.},
   keywords  = {\_BibTex to MD Git;EPubs Books;AEC;RNIB;ePub;git-lit}
-}
-
-@ARTICLE{Higgins2005-au,
-  title        = {Dewey’s conception of vocation: existential, aesthetic, and
-                  educational implications for teachers},
-  author       = {Higgins, Christopher},
-  journaltitle = {Journal of Curriculum Studies},
-  publisher    = {Informa UK Limited},
-  volume       = {37},
-  issue        = {4},
-  pages        = {441--464},
-  date         = {2005-07},
-  doi          = {10.1080/00220270500048502},
-  issn         = {0022-0272,1366-5839},
-  abstract     = {I offer a close reconstruction of John Dewey’s account of
-                  vocation in Democracy and Education, bringing out the
-                  existential and aesthetic dimensions of Dewey’s idea that
-                  vocations constitute perceptual environments for their
-                  practitioners. Although Dewey offers this idea to teachers
-                  only as an insight about student development, I contend that
-                  its most powerful educational implication concerns the growth
-                  of teachers. Picking up where Dewey left off, I investigate to
-                  what extent teaching constitutes an educative environment for
-                  teachers. I conclude that, while the environment of teaching
-                  is an exceedingly rich one, the basic working conditions of
-                  teachers and the ethos of education often frustrate their
-                  attempts to interact with this environment. I conclude with a
-                  critique of some of the forces that narrow the range of what
-                  teachers notice, feel, and learn in the course of their work.},
-  url          = {http://dx.doi.org/10.1080/00220270500048502},
-  note         = {See [[@Billett2026-br]]},
-  keywords     = {Education;Philosophy of Education;VET;git-lit},
-  language     = {en}
 }
 
 @INBOOK{Stevenson2003-ad,
