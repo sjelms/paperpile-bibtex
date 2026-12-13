@@ -52152,6 +52152,96 @@
   language  = {en}
 }
 
+@INBOOK{Billett2025-lw,
+  title     = {Practice pedagogies},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {119--137},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-10},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-10},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-sl,
+  title     = {Personal (epistemological) practices at work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {138--156},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-11},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-11},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-uc,
+  title     = {Prospects for learning through work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {157--174},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-12},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-12},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-uy,
+  title     = {Learning through work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {3--23},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-2},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-2},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-ay,
+  title     = {Occupations, occupational knowledge and its learning},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {24--40},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-3},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-3},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-pp,
+  title     = {Learning through work},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {43--60},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-5},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-5},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
 @INBOOK{Billett2026-br,
   title     = {Occupations, situations and knowledge required for work},
   author    = {Billett, Stephen},
@@ -52187,6 +52277,36 @@
                enacted.},
   url       = {http://dx.doi.org/10.4324/9781003519416-6},
   keywords  = {Learning-Through-Work-Billett2026-ex;Book (child)},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-qm,
+  title     = {Being innovative},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {79--98},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-7},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-7},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
+  language  = {en}
+}
+
+@INBOOK{Billett2025-zs,
+  title     = {Practice curriculum},
+  author    = {Billett, Stephen},
+  booktitle = {Learning Through Work},
+  publisher = {Routledge},
+  location  = {London},
+  pages     = {101--118},
+  date      = {2025-07-25},
+  doi       = {10.4324/9781003519416-9},
+  isbn      = {9781003519416},
+  url       = {http://dx.doi.org/10.4324/9781003519416-9},
+  keywords  = {Learning-Through-Work-Billett2026-ex},
   language  = {en}
 }
 
