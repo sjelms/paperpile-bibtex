@@ -4248,18 +4248,6 @@
   language  = {en}
 }
 
-@BOOK{Turner1976-av,
-  title     = {Housing by people},
-  author    = {Turner, John F C},
-  publisher = {Marion Boyars},
-  location  = {London, England},
-  edition   = {2},
-  date      = {1976-01-01},
-  pagetotal = {162},
-  isbn      = {9780714525693},
-  series    = {Open Forum S.}
-}
-
 @BOOK{Porter1980-vi,
   title     = {Competitive Strategy: Techniques for Analyzing Industries and
                Competitors},
@@ -7334,6 +7322,28 @@
   keywords  = {UCL - University College London;\_BibTex to MD
                Git;llm-wiki-workflow;UCL;git-lit},
   language  = {en}
+}
+
+@BOOK{Turner1976-av,
+  title     = {Housing by People: Towards Autonomy in Building Environments},
+  author    = {Turner, John Francis Charlewood},
+  publisher = {Marion Boyars},
+  location  = {London, England},
+  edition   = {2},
+  date      = {1976-01-08},
+  pagetotal = {162},
+  isbn      = {9780714525693},
+  abstract  = {John Turner's classic essay makes a unique contribution to
+               housing theory and practise. His Three Laws of Housing summarize
+               the psychological, social and economic basis of his thesis: 1:
+               When people have no control over, nor responsibility for, key
+               decisions in the housing process, dwelling environments may
+               become a barrier to personal fulfilment and a burden on the
+               economy. 2. The important thing about housing is not what it is
+               but what it does in people's lives. 3. Deficiencies and
+               imperfections in your housing are infinitely more tolerable if
+               they are your responsibility than if they are somebody else's.},
+  series    = {Open Forum S.}
 }
 
 @BOOK{Abraham2025-or,
