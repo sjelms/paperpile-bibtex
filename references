@@ -4248,6 +4248,18 @@
   language  = {en}
 }
 
+@BOOK{Turner1976-av,
+  title     = {Housing by people},
+  author    = {Turner, John F C},
+  publisher = {Marion Boyars},
+  location  = {London, England},
+  edition   = {2},
+  date      = {1976-01-01},
+  pagetotal = {162},
+  isbn      = {9780714525693},
+  series    = {Open Forum S.}
+}
+
 @BOOK{Porter1980-vi,
   title     = {Competitive Strategy: Techniques for Analyzing Industries and
                Competitors},
