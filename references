@@ -837,7 +837,8 @@
   date        = {2012-10},
   pagetotal   = {228},
   isbn        = {9781908418296},
-  keywords    = {Government Report;Bricklayer;Report;Employment;Labor;git-lit}
+  keywords    = {Government Report;Bricklayer;\_BibTex to MD
+                 Git;Report;Employment;Labor;git-lit}
 }
 
 @BOOK{Kuckartz2023-rj,
@@ -7457,7 +7458,7 @@
                   examine productivity and changes in early modern business.},
   url          = {https://www.jstor.org/stable/26642890},
   urldate      = {2026-10-18},
-  keywords     = {RLW-1;Bricklayer;UCL;git-lit}
+  keywords     = {RLW-1;Bricklayer;\_BibTex to MD Git;UCL;git-lit}
 }
 
 @REPORT{Ministry-of-Housing-Communities-and-Local-Government2025-bf,
@@ -12590,8 +12591,8 @@
                   influence the outcomes of apprentice training for craftspeople
                   in the construction sector.},
   url          = {https://doi.org/10.1108/ET-02-2019-0041},
-  keywords     = {Frontiers import [Aug 11];Journal
-                  Articles;Bricklayer;Workplace Learning;AEC;Training;git-lit}
+  keywords     = {Frontiers import [Aug 11];Journal Articles;Bricklayer;\_BibTex
+                  to MD Git;Workplace Learning;AEC;Training;git-lit}
 }
 
 @ARTICLE{Bilginsoy2003-vq,
@@ -74223,7 +74224,7 @@
                   contractors. The actual wages paid to London building workers
                   were substantially below current estimates.},
   url          = {http://dx.doi.org/10.1111/ehr.12491},
-  keywords     = {Bricklayer;UCL;Labor;Economics;AEC;git-lit},
+  keywords     = {Bricklayer;\_BibTex to MD Git;UCL;Labor;Economics;AEC;git-lit},
   language     = {en}
 }
 
