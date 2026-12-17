@@ -71785,23 +71785,6 @@
                Literature;Book (child);ePub}
 }
 
-@INBOOK{Lin2020-ck,
-  title     = {Visual and Virtual Progress Monitoring in Construction 4.0},
-  author    = {Lin, Jacob J and Golparvar-Fard, Mani},
-  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
-  booktitle = {Construction 4.0: An Innovation Platform for the Built
-               Environment},
-  publisher = {Routledge},
-  pages     = {240--263},
-  date      = {2020-02-06},
-  doi       = {10.1201/9780429398100-13},
-  isbn      = {9780429398100},
-  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-13/visual-virtual-progress-monitoring-construction-4-0-jacob-lin-mani-golparvar-fard?context=ubx&refId=1258f57f-8398-473c-bf8c-291d03b7664c},
-  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
-               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
-               Literature;Book (child);ePub}
-}
-
 @BOOK{Denscombe2021-wl,
   title     = {The Good Research Guide: Research Methods for Small-Scale Social
                Research Projects},
@@ -80612,6 +80595,51 @@
                evolution of the construction industry and adapt to the
                challenges of this century.},
   url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-23/emerging-trends-research-directions-eyuphan-koc-evangelos-pantazis-lucio-soibelman-david-gerber?context=ubx&refId=85fee4ba-36e9-440d-9909-98413add42d7},
+  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
+               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
+               Literature;Book (child);ePub}
+}
+
+@INBOOK{Lin2020-ck,
+  title     = {Visual and Virtual Progress Monitoring in Construction 4.0},
+  author    = {Lin, Jacob J and Golparvar-Fard, Mani},
+  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
+  booktitle = {Construction 4.0: An Innovation Platform for the Built
+               Environment},
+  publisher = {Routledge},
+  pages     = {240--263},
+  date      = {2020-02-06},
+  doi       = {10.1201/9780429398100-13},
+  isbn      = {9780429398100},
+  abstract  = {The exponential increase in the volume of images and videos
+               captured in the built environment with smartphones, fixed
+               cameras, unmanned aerial and ground vehicles, and laser scanning
+               devices, provides a unique opportunity to digitally record and
+               analyze the entire construction life cycle. To make these ambient
+               big visual data actionable, research has developed and applied
+               state-of-the-art computer vision techniques to produce 3D reality
+               models of ongoing operations and automatically organize and
+               manage them over project timelines. The integration of these
+               models with Building Information Modeling (BIM) and project
+               schedules has enabled development and use of many new solutions
+               for progress monitoring, safety inspection, quality
+               assessment/control, productivity analysis, operation maintenance,
+               and building energy performance. In this chapter, we present how
+               the cutting-edge computer vision and machine learning techniques
+               such as deep learning, object detection and Structure from Motion
+               together with BIM and schedule are integrated and applied in the
+               context of built environment to enable performance monitoring.
+               For each use case we will provide a concise literature review and
+               assessment of current state-of-the-art solutions in the market,
+               and will discuss the key underlying methods and recent solutions
+               in detail. We will demonstrate their real-world performance by
+               using multiple building and infrastructure project case studies.
+               We will also discuss the tangible benefits in forms of Return on
+               Investment and will share lessons learned across these projects.
+               The challenges of applying these techniques in typical project
+               workflows and open areas for research and development are also
+               discussed in detail.},
+  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-13/visual-virtual-progress-monitoring-construction-4-0-jacob-lin-mani-golparvar-fard?context=ubx&refId=1258f57f-8398-473c-bf8c-291d03b7664c},
   keywords  = {Construction 4-0 -- An Innovation Platform for the Built
                Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
                Literature;Book (child);ePub}
