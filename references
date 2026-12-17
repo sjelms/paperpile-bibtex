@@ -71768,23 +71768,6 @@
                Learning;Book (child);git-lit;ePub}
 }
 
-@INBOOK{Sawhney2020-gd,
-  title     = {Construction 4.0: Introduction and Overview},
-  author    = {Sawhney, Anil and Riley, Mike and Irizarry, Javier},
-  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
-  booktitle = {Construction 4.0: An Innovation Platform for the Built
-               Environment},
-  publisher = {Routledge},
-  pages     = {3--22},
-  date      = {2020-02-06},
-  doi       = {10.1201/9780429398100-1},
-  isbn      = {9780429398100},
-  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-1/construction-4-0-anil-sawhney-mike-riley-javier-irizarry?context=ubx&refId=1306fb75-61f4-4a66-a27e-12a77144f3a3},
-  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
-               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
-               Literature;Book (child);ePub}
-}
-
 @BOOK{Denscombe2021-wl,
   title     = {The Good Research Guide: Research Methods for Small-Scale Social
                Research Projects},
@@ -80640,6 +80623,54 @@
                workflows and open areas for research and development are also
                discussed in detail.},
   url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-13/visual-virtual-progress-monitoring-construction-4-0-jacob-lin-mani-golparvar-fard?context=ubx&refId=1258f57f-8398-473c-bf8c-291d03b7664c},
+  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
+               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
+               Literature;Book (child);ePub}
+}
+
+@INBOOK{Sawhney2020-gd,
+  title     = {Construction 4.0: Introduction and Overview},
+  author    = {Sawhney, Anil and Riley, Mike and Irizarry, Javier},
+  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
+  booktitle = {Construction 4.0: An Innovation Platform for the Built
+               Environment},
+  publisher = {Routledge},
+  pages     = {3--22},
+  date      = {2020-02-06},
+  doi       = {10.1201/9780429398100-1},
+  isbn      = {9780429398100},
+  abstract  = {The Fourth Industrial Revolution and the Industry 4.0 framework
+               can be adopted and adapted by the construction industry to
+               transform itself into a highly efficient, quality-centered and
+               safe industry capable of successfully delivering on the demands
+               placed on it by society. This adoption and adaptation of the
+               Industry 4.0 framework for the construction sector is called
+               Construction 4.0 and is comprised of both physical and digital
+               technologies. Broadly, the framework consists of two main
+               components: (1) cyber-physical systems and (2) Digital
+               Ecosystems. Each of these two components is further supported by
+               emerging technologies and systems such as robotics,
+               industrialized construction, additive manufacturing, artificial
+               intelligence, unmanned aerial systems, and digital fabrication.
+               It is envisioned that the current challenges that the industry
+               faces can be overcome by using the Construction 4.0 framework. It
+               promises to reshape the way built environment assets are designed
+               and constructed. The authors envision far-reaching implications
+               of the Construction 4.0 framework. Two broad streams of
+               innovation are taking place in the industry. On the physical
+               production front the construction industry, albeit slowly, is
+               embracing the use of digital fabrication, modern methods of
+               construction, robotics, and equipment, products, and tools with
+               embedded systems. Building Information Modeling and Common Data
+               Environment are catalyzing a digital transformation and changing
+               how the design and construction processes are conducted. For
+               example, unmanned aerial systems are used to collect images to
+               monitor construction progress, quality, and safety on the site.
+               While the two innovation streams—physical and digital—can
+               progress independently, the Construction 4.0 framework links the
+               two streams and fundamentally transforms the way we design and
+               build today and in years to come.},
+  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-1/construction-4-0-anil-sawhney-mike-riley-javier-irizarry?context=ubx&refId=1306fb75-61f4-4a66-a27e-12a77144f3a3},
   keywords  = {Construction 4-0 -- An Innovation Platform for the Built
                Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
                Literature;Book (child);ePub}
