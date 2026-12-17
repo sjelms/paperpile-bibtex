@@ -71802,24 +71802,6 @@
                Literature;Book (child);ePub}
 }
 
-@INBOOK{Koc2020-nl,
-  title     = {Emerging Trends and Research Directions},
-  author    = {Koc, Eyuphan and Pantazis, Evangelos and Soibelman, Lucio and
-               Gerber, David J},
-  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
-  booktitle = {Construction 4.0: An Innovation Platform for the Built
-               Environment},
-  publisher = {Routledge},
-  pages     = {460--476},
-  date      = {2020-02-06},
-  doi       = {10.1201/9780429398100-23},
-  isbn      = {9780429398100},
-  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-23/emerging-trends-research-directions-eyuphan-koc-evangelos-pantazis-lucio-soibelman-david-gerber?context=ubx&refId=85fee4ba-36e9-440d-9909-98413add42d7},
-  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
-               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
-               Literature;Book (child);ePub}
-}
-
 @BOOK{Denscombe2021-wl,
   title     = {The Good Research Guide: Research Methods for Small-Scale Social
                Research Projects},
@@ -80572,6 +80554,64 @@
                reflection on the experiences of real-life application of C4.0
                technologies and the future landscape for development.},
   url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-21/construction-4-0-case-studies-cristina-toca-p%C3%A9rez-dayana-bastos-costa-mike-farragher?context=ubx&refId=8db25f10-52f9-4254-b384-3bebe1a38c38},
+  keywords  = {Construction 4-0 -- An Innovation Platform for the Built
+               Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
+               Literature;Book (child);ePub}
+}
+
+@INBOOK{Koc2020-nl,
+  title     = {Emerging Trends and Research Directions},
+  author    = {Koc, Eyuphan and Pantazis, Evangelos and Soibelman, Lucio and
+               Gerber, David J},
+  editor    = {Sawhney, Anil and Riley, Michael and Irizarry, Javier},
+  booktitle = {Construction 4.0: An Innovation Platform for the Built
+               Environment},
+  publisher = {Routledge},
+  pages     = {460--476},
+  date      = {2020-02-06},
+  doi       = {10.1201/9780429398100-23},
+  isbn      = {9780429398100},
+  abstract  = {The so-called Fourth Industrial Revolution is characterized by
+               the paradigm-shifting changes in manufacturing since the
+               introduction of programmable logic controllers, underlining the
+               concepts of increased digitization and automation, modularization
+               of production, mass customization and self-organization. The AEC
+               (architecture, engineering, construction) industry has been less
+               perceptive of 4.0 developments than others (e.g. aerospace and
+               automotive industries) due to numerous factors stemming from the
+               complexity of building design and delivery as well as the
+               fragmented nature of the construction industry combined with a
+               technological risk aversion, all of which are factors that do not
+               underpin innovation. In this chapter, the authors present a
+               background on diffusion of innovation in the AEC industry and an
+               expanded discussion on factors hindering and motivating
+               innovation highlighting the clash between fragmentation and
+               integration. Moreover, to capture emerging trends in the
+               industry, a revised categorization of Construction 4.0 concepts
+               and technologies set the stage for a discussion regarding the
+               corresponding stages of diffusion each concept or technology is
+               currently demonstrating. This discussion distinguishes between
+               various project phases (i.e. design and engineering,
+               construction, operation). Some of these concepts and technologies
+               are highlighted to open doors for conceptual discussions on
+               integral versus modular innovations, proximity, etc. The authors
+               also touch on revealed opportunities for novel and more
+               collaborative project delivery methods such as IPD (Integrated
+               Project Delivery), and how this may speed up integral 4.0
+               innovations in a reciprocal feedback manner. Further, a broad
+               vision on revising the design and construction curricula is put
+               forward towards allowing for more cross-disciplinary information
+               flow from disciplines that are traditionally left out from AEC
+               training and practice. Lastly, the authors suggest future
+               directions both for industry and academia for introducing
+               interdisciplinary research methods which will allow engineers to
+               take the leadership back in developing their own design and
+               engineering tools (from software engineers) that will allow them
+               to lead the AEC in the information age. This diverse preparation
+               is regarded necessary for architects and engineers to lead the
+               evolution of the construction industry and adapt to the
+               challenges of this century.},
+  url       = {https://www.taylorfrancis.com/chapters/edit/10.1201/9780429398100-23/emerging-trends-research-directions-eyuphan-koc-evangelos-pantazis-lucio-soibelman-david-gerber?context=ubx&refId=85fee4ba-36e9-440d-9909-98413add42d7},
   keywords  = {Construction 4-0 -- An Innovation Platform for the Built
                Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
                Literature;Book (child);ePub}
