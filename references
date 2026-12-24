@@ -3069,6 +3069,25 @@
   keywords     = {\_XR MR VR AR;Game Engine;Multimedia}
 }
 
+@BOOK{McClanahan2026-ob,
+  title     = {Beneath the Wage: Tips, tasks, and gigs in the age of service
+               work},
+  author    = {McClanahan, Annie},
+  publisher = {Zone Books},
+  location  = {New York, NY},
+  date      = {2026-04-07},
+  pagetotal = {368},
+  isbn      = {9781945861093,9781945861109},
+  abstract  = {"Beneath the Wage offers a new history and theory of contemporary
+               service work, arguing that representations of service work-from
+               pop culture to radical labor imaginaries-reveal how our everyday
+               lives are mediated by the tasks of service labor and what new
+               forms of solidarity might emerge from such widely shared working
+               conditions"--},
+  keywords  = {RNIB;ePub;Economics;Labor},
+  language  = {en}
+}
+
 @INPROCEEDINGS{Hamlin2006-gf,
   title     = {Do spatial abilities impact the learning of {3D} solid modeling
                software?},
@@ -78839,24 +78858,6 @@
   keywords  = {Learning-In-Workplace-Billett2001-nj;\_BibTex to MD Git;Book
                (child);ePub;git-lit;Knowledge - Skill Acquisition;VET;Workplace
                Learning}
-}
-
-@BOOK{McClanahan2026-ob,
-  title     = {Beneath the Wage: Tips, tasks, and gigs in the age of service
-               work},
-  author    = {McClanahan, Annie},
-  publisher = {Zone Books},
-  location  = {New York, NY},
-  date      = {2026-04-07},
-  pagetotal = {368},
-  isbn      = {9781945861093,9781945861109},
-  abstract  = {"Beneath the Wage offers a new history and theory of contemporary
-               service work, arguing that representations of service work-from
-               pop culture to radical labor imaginaries-reveal how our everyday
-               lives are mediated by the tasks of service labor and what new
-               forms of solidarity might emerge from such widely shared working
-               conditions"--},
-  language  = {en}
 }
 
 @ARTICLE{Vandenberg1988-eq,
