@@ -3091,11 +3091,25 @@
 @ARTICLE{David1990-qu,
   title        = {The Dynamo and the Computer: An Historical Perspective On the
                   Modern Productivity Paradox},
-  author       = {David, Paul},
+  author       = {David, Paul A},
   journaltitle = {American Economic Review},
   volume       = {80},
   pages        = {355--361},
-  date         = {1990}
+  date         = {1990},
+  abstract     = {Many observers of recent trends in the industrialized
+                  economies of the West have been perplexed by the conjecture of
+                  rapid technological innovation with disappointingly slow gains
+                  in measured productivity. A generation of economists who were
+                  brought up to identify increases in total factor productivity
+                  indexes with "technical progress” has found it quite
+                  paradoxical for the growth accountants' residual measure of
+                  "the advance of knowledge" to have vanished at the very same
+                  time that a wave of major innovations was appearing-in
+                  microelectronics, in communications technologies based on
+                  lasers and fiber optics, in composite materials, and in
+                  biotechnology. Disappointments with “ the computer revolution"
+                  and the newly dawned "information age" in this regard have
+                  been keenly felt.}
 }
 
 @INPROCEEDINGS{Hamlin2006-gf,
