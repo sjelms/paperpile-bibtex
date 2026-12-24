@@ -3088,6 +3088,16 @@
   language  = {en}
 }
 
+@ARTICLE{David1990-qu,
+  title        = {The Dynamo and the Computer: An Historical Perspective On the
+                  Modern Productivity Paradox},
+  author       = {David, Paul},
+  journaltitle = {American Economic Review},
+  volume       = {80},
+  pages        = {355--361},
+  date         = {1990}
+}
+
 @INPROCEEDINGS{Hamlin2006-gf,
   title     = {Do spatial abilities impact the learning of {3D} solid modeling
                software?},
