@@ -42340,16 +42340,6 @@
   language  = {en}
 }
 
-@BOOK{Lessing2006-bg,
-  title     = {Industrialised house-building: Concept and processes},
-  author    = {Lessing, Jerker},
-  publisher = {Department of Construction Sciences, Lund University},
-  date      = {2006},
-  pagetotal = {197},
-  isbn      = {9789163192548},
-  language  = {en}
-}
-
 @BOOK{Schumpeter1976-zs,
   title     = {Capitalism, Socialism, and Democracy},
   author    = {Schumpeter, Joseph A},
@@ -80747,4 +80737,33 @@
   keywords  = {Construction 4-0 -- An Innovation Platform for the Built
                Environment;\_In ClickUp;\_In Notion;\_In Readwise;AEC;\_New
                Literature;Book (child);ePub}
+}
+
+@PHDTHESIS{Lessing2006-bg,
+  type      = {phdthesis},
+  title     = {Industrialised House-Building: Concept and Processes},
+  author    = {Lessing, Jerker},
+  publisher = {Department of Construction Sciences, Lund University},
+  date      = {2006},
+  pagetotal = {197},
+  isbn      = {9789163192548},
+  abstract  = {This thesis presents an overall description and definition of the
+               concept Industrialised House-Building, its process structure and
+               process management. Today there is a strong focus on
+               industrialised house-building in Sweden. The traditional building
+               industry is mainly project-oriented, which has led to
+               fragmentation and a lack of continuity of the process as well as
+               low productivity development. Other industrial sectors have
+               achieved great benefits by using concepts such as Lean Production
+               and Supply Chain Management. Within several companies in the
+               building sector, industrialisation has become a strategic area of
+               development in order to create business opportunities and more
+               efficient methods for construction. In this context, there is a
+               need of a clear description of the concept Industrialised
+               House-Building, which can be used for further research,
+               development and implementation. Furthermore, the development
+               towards an industrialised house-building process will lead to
+               consequences for the structure and management of the building
+               process, which need to be investigated.},
+  language  = {en}
 }
