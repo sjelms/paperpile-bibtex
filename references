@@ -42340,6 +42340,16 @@
   language  = {en}
 }
 
+@BOOK{Lessing2006-bg,
+  title     = {Industrialised house-building: Concept and processes},
+  author    = {Lessing, Jerker},
+  publisher = {Department of Construction Sciences, Lund University},
+  date      = {2006},
+  pagetotal = {197},
+  isbn      = {9789163192548},
+  language  = {en}
+}
+
 @BOOK{Schumpeter1976-zs,
   title     = {Capitalism, Socialism, and Democracy},
   author    = {Schumpeter, Joseph A},
