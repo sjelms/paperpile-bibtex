@@ -35738,6 +35738,34 @@
   language     = {en}
 }
 
+@ARTICLE{Paker2026-kx,
+  title        = {Predictive Modeling the Past},
+  author       = {Paker, Meredith and Stephenson, Judy Z and Wallis, Patrick},
+  journaltitle = {Economic History Working Papers},
+  institution  = {London School of Economics and Political Science},
+  number       = {379},
+  date         = {2026-11-11},
+  abstract     = {Understanding long-run economic growth requires reliable
+                  historical data, yet the vast majority of long-run economic
+                  time series are drawn from incomplete records with significant
+                  temporal and geographic gaps. Conventional solutions to these
+                  gaps rely on linear regressions that risk bias or overfitting
+                  when data are scarce. We introduce “past predictive modeling,”
+                  a framework that leverages machine learning and out-of-sample
+                  predictive modeling techniques to reconstruct representative
+                  historical time series from scarce data. Validating our
+                  approach using nominal wage data from England, 1300-1900, we
+                  show that this new method leads to more accurate and
+                  generalizable estimates, with bootstrapped standard errors
+                  72\% lower than benchmark linear regressions. Beyond just
+                  bettering accuracy, these improved wage estimates for England
+                  yield new insights into the impact of the Black Death on
+                  inequality, the economic geography of pre-industrial growth,
+                  and productivity over the long-run.},
+  series       = {Economic History Working Papers},
+  url          = {https://researchonline.lse.ac.uk/id/eprint/128852}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
