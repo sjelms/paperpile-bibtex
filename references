@@ -35685,6 +35685,22 @@
   language    = {en}
 }
 
+@ARTICLE{Flude1977-vq,
+  title        = {The development of an occupational self-concept and commitment
+                  to an occupation in a group of skilled manual workers},
+  author       = {Flude, R A},
+  journaltitle = {The Sociological Review},
+  publisher    = {SAGE Publications},
+  volume       = {25},
+  issue        = {1},
+  pages        = {41--50},
+  date         = {1977-02},
+  doi          = {10.1111/j.1467-954x.1977.tb00277.x},
+  issn         = {0038-0261,1467-954X},
+  url          = {http://dx.doi.org/10.1111/j.1467-954x.1977.tb00277.x},
+  language     = {en}
+}
+
 @INBOOK{Unwin2008-og,
   title     = {Worlds within worlds: the relationship between context and
                pedagogy inthe workplace},
