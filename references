@@ -1252,6 +1252,22 @@
                   been keenly felt.}
 }
 
+@ARTICLE{Atack2024-oe,
+  title        = {De-skilling: Evidence from late nineteenth century American
+                  manufacturing},
+  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
+  journaltitle = {Explorations in Economic History},
+  publisher    = {Elsevier BV},
+  volume       = {91},
+  issue        = {101554},
+  pages        = {101554},
+  date         = {2024-01},
+  doi          = {10.1016/j.eeh.2023.101554},
+  issn         = {0014-4983,1090-2457},
+  url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
+  language     = {en}
+}
+
 @INBOOK{Billett2026-sc,
   title     = {Learning through work},
   author    = {Billett, Stephen},
