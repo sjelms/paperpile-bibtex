@@ -1255,7 +1255,8 @@
                fundamental for personal, economic, and societal development.},
   series    = {OECD Skills Studies},
   url       = {http://dx.doi.org/10.1787/b263dc5d-en},
-  keywords  = {git-lit;Knowledge - Skill Acquisition;Skill demand;VET;Report},
+  keywords  = {git-lit;Knowledge - Skill Acquisition;Skill
+               demand;VET;Report;Labor},
   language  = {en}
 }
 
