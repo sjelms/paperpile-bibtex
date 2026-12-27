@@ -79547,6 +79547,39 @@
   keywords     = {\_BibTex to MD Git;Economics;git-lit}
 }
 
+@ARTICLE{Atack2024-oe,
+  title        = {De-skilling: Evidence from late nineteenth century American
+                  manufacturing},
+  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
+  journaltitle = {Explorations in Economic History},
+  publisher    = {Elsevier BV},
+  volume       = {91},
+  issue        = {101554},
+  pages        = {101554},
+  date         = {2024-01},
+  doi          = {10.1016/j.eeh.2023.101554},
+  issn         = {0014-4983,1090-2457},
+  abstract     = {The longstanding view in US economic history is that the shift
+                  in manufacturing in the nineteenth century from the hand labor
+                  artisan shop to the machine labor of the mechanized factory
+                  led to “labor de-skilling” – the substitution of less skilled
+                  workers, such as operatives, for skilled craft workers.
+                  Investigating the Department of Labor's 1899 Hand and Machine
+                  Labor Study, we show the adoption of inanimate power, which we
+                  call “mechanization,” did induce de-skilling at the production
+                  operation level. However, while the treatment effect of
+                  mechanization was economically and statistically significant,
+                  it accounted for only 16 percent of the de-skilling on average
+                  in the sample, using our preferred IV estimator. Broadening
+                  the scope of our inquiry, we find that variations in the
+                  division of labor, as captured by the share of production
+                  tasks performed by the average worker, accounted for a
+                  substantially larger fraction.},
+  url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
+  keywords     = {Economics;Labor;git-lit},
+  language     = {en}
+}
+
 @ARTICLE{Stevenson2001-uc,
   title        = {Vocational knowledge and its specification},
   author       = {Stevenson, John C},
@@ -80813,38 +80846,6 @@
   language    = {en}
 }
 
-@ARTICLE{Atack2024-oe,
-  title        = {De-skilling: Evidence from late nineteenth century American
-                  manufacturing},
-  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
-  journaltitle = {Explorations in Economic History},
-  publisher    = {Elsevier BV},
-  volume       = {91},
-  issue        = {101554},
-  pages        = {101554},
-  date         = {2024-01},
-  doi          = {10.1016/j.eeh.2023.101554},
-  issn         = {0014-4983,1090-2457},
-  abstract     = {The longstanding view in US economic history is that the shift
-                  in manufacturing in the nineteenth century from the hand labor
-                  artisan shop to the machine labor of the mechanized factory
-                  led to “labor de-skilling” – the substitution of less skilled
-                  workers, such as operatives, for skilled craft workers.
-                  Investigating the Department of Labor's 1899 Hand and Machine
-                  Labor Study, we show the adoption of inanimate power, which we
-                  call “mechanization,” did induce de-skilling at the production
-                  operation level. However, while the treatment effect of
-                  mechanization was economically and statistically significant,
-                  it accounted for only 16 percent of the de-skilling on average
-                  in the sample, using our preferred IV estimator. Broadening
-                  the scope of our inquiry, we find that variations in the
-                  division of labor, as captured by the share of production
-                  tasks performed by the average worker, accounted for a
-                  substantially larger fraction.},
-  url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
-  language     = {en}
-}
-
 @ARTICLE{Paker2026-kx,
   title        = {Predictive Modeling the Past},
   author       = {Paker, Meredith and Stephenson, Judy Z and Wallis, Patrick},
@@ -80870,7 +80871,8 @@
                   inequality, the economic geography of pre-industrial growth,
                   and productivity over the long-run.},
   series       = {Economic History Working Papers},
-  url          = {https://researchonline.lse.ac.uk/id/eprint/128852}
+  url          = {https://researchonline.lse.ac.uk/id/eprint/128852},
+  keywords     = {Economics;Labor;git-lit}
 }
 
 @ARTICLE{Atack2019-hy,
@@ -80895,7 +80897,8 @@
                   productivity. Our analysis sheds light on the ability of
                   modern task-based models to account for the effects of
                   historical mechanization.},
-  url          = {https://www.aeaweb.org/articles?id=10.1257/jep.33.2.51}
+  url          = {https://www.aeaweb.org/articles?id=10.1257/jep.33.2.51},
+  keywords     = {Economics;Labor;git-lit}
 }
 
 @INBOOK{Katz2014-fi,
@@ -80927,5 +80930,5 @@
                demand for high skill (white collar) workers grew more rapidly
                than the supply starting well before the Civil War.},
   url       = {http://dx.doi.org/10.3386/w18752},
-  keywords  = {Economics;Labor}
+  keywords  = {Economics;Labor;git-lit}
 }
