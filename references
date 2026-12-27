@@ -3069,29 +3069,6 @@
   keywords     = {\_XR MR VR AR;Game Engine;Multimedia}
 }
 
-@BOOK{McClanahan2026-ob,
-  title     = {Beneath the Wage: Tips, Tasks, and Gigs in the Age of Service
-               Work},
-  author    = {McClanahan, Annie},
-  publisher = {Zone Books},
-  location  = {New York, NY},
-  date      = {2026-04-07},
-  pagetotal = {368},
-  isbn      = {9781945861093,9781945861109},
-  abstract  = {Assembling a diverse set of sources for understanding and
-               reimagining service work—from reality television and conceptual
-               poetry to novels and workers’ own descriptions of what they
-               do—McClanahan explores three paradigmatic types of contemporary
-               service labor: superexploited tipwork, deskilled clerical
-               microwork, and informalized gigwork. She shows how work done
-               “beneath the wage” depends on racialized and gendered forms of
-               economic domination, is often excluded from labor organizing and
-               regulation, and yet has begun to generate a new politics of
-               social reproduction and solidarity.},
-  keywords  = {RNIB;ePub;Economics;Labor},
-  language  = {en}
-}
-
 @ARTICLE{David1990-qu,
   title        = {The Dynamo and the Computer: An Historical Perspective On the
                   Modern Productivity Paradox},
