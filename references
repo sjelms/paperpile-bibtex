@@ -1125,22 +1125,6 @@
   language  = {en}
 }
 
-@ARTICLE{Martin1991-zs,
-  title        = {Laboratory for Cognitive Studies of Work: A Case Study of the
-                  Intellectual Implications of a New Technology},
-  author       = {Martin, Laura M W and Scribner, Sylvia},
-  journaltitle = {Teachers College Record (1970)},
-  publisher    = {SAGE Publications},
-  volume       = {92},
-  issue        = {4},
-  pages        = {582--602},
-  date         = {1991-02},
-  doi          = {10.1177/016146819109200402},
-  issn         = {0161-4681,1467-9620},
-  url          = {http://dx.doi.org/10.1177/016146819109200402},
-  language     = {en}
-}
-
 @REPORT{Ministry-of-Housing-Communities-and-Local-Government2025-cf,
   type        = {resreport},
   title       = {Proposed Reforms to the National Planning Policy Framework and
@@ -41018,6 +41002,25 @@
   issn         = {0028-0836,1476-4687},
   url          = {https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=eM916YMAAAAJ:qjMakFHDy7sC},
   keywords     = {\_XR MR VR AR;Psychology;UCL;Columbia University}
+}
+
+@ARTICLE{Martin1991-zs,
+  title        = {Laboratory for Cognitive Studies of Work: A Case Study of the
+                  Intellectual Implications of a New Technology},
+  author       = {Martin, Laura M W and Scribner, Sylvia},
+  journaltitle = {Teachers College Record (1970)},
+  publisher    = {SAGE Publications},
+  volume       = {92},
+  issue        = {4},
+  pages        = {582--602},
+  date         = {1991-02},
+  doi          = {10.1177/016146819109200402},
+  issn         = {0161-4681,1467-9620},
+  abstract     = {In this article, we review a number of themes that emerged as
+                  we undertook a study of how new technology affects the working
+                  procedures and mental activity of industrial machinists.},
+  url          = {http://dx.doi.org/10.1177/016146819109200402},
+  language     = {en}
 }
 
 @MISC{Stahl2023-dx,
