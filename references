@@ -18025,6 +18025,21 @@
   language     = {en}
 }
 
+@BOOK{Organisation-for-Economic-Co-Operation-and-Development2016-gr,
+  title     = {Skills matter},
+  author    = {{Organisation for Economic Co-Operation and Development}},
+  publisher = {Organization for Economic Co-operation and Development (OECD)},
+  location  = {Paris Cedex, France},
+  date      = {2016-06-28},
+  pagetotal = {158},
+  doi       = {10.1787/9789264258051-en},
+  issn      = {2307-8731},
+  isbn      = {9789264258044,9789264258051},
+  series    = {OECD Skills Studies},
+  url       = {http://dx.doi.org/10.1787/9789264258051-en},
+  language  = {en}
+}
+
 @ARTICLE{Habgood-Coote2025-qu,
   title        = {Collective action, work, and partial plans},
   author       = {Habgood-Coote, Joshua},
