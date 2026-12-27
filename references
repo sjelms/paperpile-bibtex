@@ -74354,9 +74354,9 @@
                   Articles;Recommended;Course Assignment}
 }
 
-@BOOK{Organisation-for-Economic-Co-Operation-and-Development2016-zt,
+@BOOK{OECD2016-rd,
   title     = {The Survey of Adult Skills: Reader's Companion, Second Edition},
-  author    = {{Organisation for Economic Co-Operation and Development}},
+  author    = {{OECD}},
   publisher = {Organization for Economic Co-operation and Development (OECD)},
   location  = {Paris Cedex, France},
   edition   = {2},
