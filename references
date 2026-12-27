@@ -1252,22 +1252,6 @@
                   been keenly felt.}
 }
 
-@ARTICLE{Atack2024-oe,
-  title        = {De-skilling: Evidence from late nineteenth century American
-                  manufacturing},
-  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
-  journaltitle = {Explorations in Economic History},
-  publisher    = {Elsevier BV},
-  volume       = {91},
-  issue        = {101554},
-  pages        = {101554},
-  date         = {2024-01},
-  doi          = {10.1016/j.eeh.2023.101554},
-  issn         = {0014-4983,1090-2457},
-  url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
-  language     = {en}
-}
-
 @INBOOK{Billett2026-sc,
   title     = {Learning through work},
   author    = {Billett, Stephen},
@@ -35720,6 +35704,38 @@
   url         = {https://portal.research.lu.se/en/publications/industrialised-house-building-concept-and-processes/},
   keywords    = {\_BibTex to MD Git;Construction 4-0;AEC;Thesis;git-lit},
   language    = {en}
+}
+
+@ARTICLE{Atack2024-oe,
+  title        = {De-skilling: Evidence from late nineteenth century American
+                  manufacturing},
+  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
+  journaltitle = {Explorations in Economic History},
+  publisher    = {Elsevier BV},
+  volume       = {91},
+  issue        = {101554},
+  pages        = {101554},
+  date         = {2024-01},
+  doi          = {10.1016/j.eeh.2023.101554},
+  issn         = {0014-4983,1090-2457},
+  abstract     = {The longstanding view in US economic history is that the shift
+                  in manufacturing in the nineteenth century from the hand labor
+                  artisan shop to the machine labor of the mechanized factory
+                  led to “labor de-skilling” – the substitution of less skilled
+                  workers, such as operatives, for skilled craft workers.
+                  Investigating the Department of Labor's 1899 Hand and Machine
+                  Labor Study, we show the adoption of inanimate power, which we
+                  call “mechanization,” did induce de-skilling at the production
+                  operation level. However, while the treatment effect of
+                  mechanization was economically and statistically significant,
+                  it accounted for only 16 percent of the de-skilling on average
+                  in the sample, using our preferred IV estimator. Broadening
+                  the scope of our inquiry, we find that variations in the
+                  division of labor, as captured by the share of production
+                  tasks performed by the average worker, accounted for a
+                  substantially larger fraction.},
+  url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
+  language     = {en}
 }
 
 @ARTICLE{De_Jong2013-st,
