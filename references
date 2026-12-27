@@ -80932,3 +80932,14 @@
   url          = {https://researchonline.lse.ac.uk/id/eprint/128852},
   keywords     = {\_BibTex to MD Git;Economics;Labor;git-lit;UCL}
 }
+
+@BOOK{McClanahan2026-eb,
+  title     = {Beneath the wage},
+  author    = {McClanahan, Annie},
+  publisher = {Zone Books},
+  location  = {New York, NY},
+  date      = {2026-04-07},
+  pagetotal = {368},
+  isbn      = {9781945861109},
+  language  = {en}
+}
