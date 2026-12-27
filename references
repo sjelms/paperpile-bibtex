@@ -79576,7 +79576,7 @@
                   tasks performed by the average worker, accounted for a
                   substantially larger fraction.},
   url          = {http://dx.doi.org/10.1016/j.eeh.2023.101554},
-  keywords     = {Economics;Labor;git-lit},
+  keywords     = {\_BibTex to MD Git;Economics;Labor;git-lit},
   language     = {en}
 }
 
@@ -80872,7 +80872,7 @@
                   and productivity over the long-run.},
   series       = {Economic History Working Papers},
   url          = {https://researchonline.lse.ac.uk/id/eprint/128852},
-  keywords     = {Economics;Labor;git-lit}
+  keywords     = {\_BibTex to MD Git;Economics;Labor;git-lit}
 }
 
 @ARTICLE{Atack2019-hy,
@@ -80898,7 +80898,7 @@
                   modern task-based models to account for the effects of
                   historical mechanization.},
   url          = {https://www.aeaweb.org/articles?id=10.1257/jep.33.2.51},
-  keywords     = {Economics;Labor;git-lit}
+  keywords     = {\_BibTex to MD Git;Economics;Labor;git-lit}
 }
 
 @INBOOK{Katz2014-fi,
@@ -80930,5 +80930,5 @@
                demand for high skill (white collar) workers grew more rapidly
                than the supply starting well before the Civil War.},
   url       = {http://dx.doi.org/10.3386/w18752},
-  keywords  = {Economics;Labor;git-lit}
+  keywords  = {\_BibTex to MD Git;Economics;Labor;git-lit}
 }
