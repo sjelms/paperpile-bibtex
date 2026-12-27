@@ -35766,6 +35766,19 @@
   url          = {https://researchonline.lse.ac.uk/id/eprint/128852}
 }
 
+@ARTICLE{Atack2019-hy,
+  title        = {"Automation" of Manufacturing in the Late Nineteenth Century:
+                  The Hand and Machine Labor Study},
+  author       = {Atack, Jeremy and Margo, Robert A and Rhode, Paul W},
+  journaltitle = {Journal of Economic Perspectives},
+  volume       = {33},
+  issue        = {2},
+  pages        = {51--70},
+  date         = {2019-05},
+  doi          = {10.1257/jep.33.2.51},
+  url          = {http://dx.doi.org/10.1257/jep.33.2.51}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
