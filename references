@@ -16310,7 +16310,7 @@
   series    = {OECD Skills Studies},
   url       = {http://dx.doi.org/10.1787/9789264258075-en},
   keywords  = {\_BibTex to MD Git;Report;VET;Knowledge - Skill Acquisition;Skill
-               demand;git-lit},
+               demand;git-lit;Labor},
   language  = {en}
 }
 
@@ -34771,6 +34771,8 @@
                and adults.},
   series    = {OECD Skills Studies},
   url       = {http://dx.doi.org/10.1787/9789264258051-en},
+  keywords  = {git-lit;Knowledge - Skill Acquisition;Skill
+               demand;Labor;VET;Report},
   language  = {en}
 }
 
