@@ -36105,17 +36105,6 @@
   language  = {English}
 }
 
-@INBOOK{Unknown2003-gq,
-  title     = {Technological change and the construction of competence},
-  booktitle = {Work Process Knowledge},
-  publisher = {Routledge},
-  pages     = {67--85},
-  date      = {2003-08-27},
-  doi       = {10.4324/9780203219690-11},
-  isbn      = {9780203219690},
-  url       = {http://dx.doi.org/10.4324/9780203219690-11}
-}
-
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
