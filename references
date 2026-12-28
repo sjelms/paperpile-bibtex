@@ -81229,7 +81229,8 @@
                   performance; and personal development plans. Conference
                   organizers are doing a thriving business, as the venues for
                   every event on this subject are packed.},
-  keywords     = {Knowledge - Skill Acquisition;Skill demand;VET;git-lit},
+  keywords     = {\_BibTex to MD Git;Knowledge - Skill Acquisition;Skill
+                  demand;VET;git-lit},
   language     = {nl}
 }
 
@@ -81251,6 +81252,7 @@
                licensed teacher, or a qualified person.},
   chapter   = {1},
   url       = {https://urn.fi/URN:NBN:fi:amk-2011122319168},
-  keywords  = {Knowledge - Skill Acquisition;Skill demand;VET;git-lit},
+  keywords  = {\_BibTex to MD Git;Knowledge - Skill Acquisition;Skill
+               demand;VET;git-lit},
   language  = {English}
 }
