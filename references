@@ -62052,20 +62052,6 @@
   language     = {en}
 }
 
-@INBOOK{Mulder2011-or,
-  title     = {The concept of competence: Blessing or Curse?},
-  author    = {Mulder, M},
-  editor    = {Torniainen, I and Mahlamäku-Kultanen, S and Nokelainen, P and
-               Ilsley, P},
-  booktitle = {Innovations for Competence Management},
-  publisher = {Lahti University of Applied Sciences},
-  location  = {Finland},
-  pages     = {11--24},
-  date      = {2011},
-  isbn      = {9789518271256},
-  language  = {English}
-}
-
 @ONLINE{Chase2025-dj,
   title     = {The Dyslexia-{ADHD} Overlap: Why Evaluators Confuse the
                Conditions},
@@ -81244,4 +81230,20 @@
                   organizers are doing a thriving business, as the venues for
                   every event on this subject are packed.},
   language     = {nl}
+}
+
+@INBOOK{Mulder2011-or,
+  title     = {The concept of competence: Blessing or Curse?},
+  author    = {Mulder, Martinus},
+  editor    = {Torniainen, Ilona and Mahlamäki-Kultanen, Seija and Nokelainen,
+               Petri and Ilsley, Paul},
+  booktitle = {Innovations for Competence Management},
+  publisher = {Lahti University of Applied Sciences},
+  location  = {Finland},
+  pages     = {11--24},
+  date      = {2011},
+  isbn      = {9789518271256},
+  chapter   = {1},
+  url       = {https://urn.fi/URN:NBN:fi:amk-2011122319168},
+  language  = {English}
 }
