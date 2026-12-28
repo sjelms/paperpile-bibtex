@@ -81203,3 +81203,13 @@
                   Acquisition;Skill demand;VET;git-lit},
   language     = {en}
 }
+
+@ARTICLE{Mulder2001-px,
+  title        = {Competentieontwikkeling in organisaties: perspectieven en
+                  praktijk},
+  author       = {Mulder, Martinus},
+  journaltitle = {'s-Gravenhage : Elsevier bedrijfsinformatie, 2001. - ISBN
+                  9061559928},
+  pages        = {319--339},
+  date         = {2001}
+}
