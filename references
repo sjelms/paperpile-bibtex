@@ -36157,6 +36157,32 @@
   language    = {nl}
 }
 
+@INBOOK{Westerhuis2011-pr,
+  title     = {The meaning of competence},
+  author    = {Westerhuis, Anneke},
+  booktitle = {Knowledge, Skills and Competence in the European Labour Market},
+  publisher = {Routledge},
+  location  = {London, England},
+  edition   = {1st Edition},
+  pages     = {84--100},
+  date      = {2011-05-13},
+  doi       = {10.4324/9780203814796-13},
+  isbn      = {9780203814796},
+  abstract  = {Differences between vocational education and training (VET)
+               systems cannot be explained only in terms of their differing
+               position within national education systems, but also in terms of
+               differences in educational concepts. Moreover, these concepts are
+               affected in turn by VET’s position within the system, as
+               illustrated in the understanding of competence in Dutch VET.
+               Although the competence concept was introduced in the most recent
+               innovation round in Dutch VET, it will be argued in this chapter
+               that its meaning is coloured by the long-standing and recurrent
+               debate on the position of VET within the education system.},
+  url       = {http://dx.doi.org/10.4324/9780203814796-13},
+  urldate   = {2026-12-28},
+  keywords  = {Knowledge-Skills-Competence}
+}
+
 @ARTICLE{De_Jong2013-st,
   title        = {Physical and virtual laboratories in science and engineering
                   education},
