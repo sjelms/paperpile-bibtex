@@ -81458,16 +81458,6 @@
   keywords = {AIEd [CCME0123];Course Assignment}
 }
 
-@ONLINE{Unknown2009-wg,
-  title     = {Naar 'nieuwe' examineringsvormen in het mbo?},
-  booktitle = {ECBO},
-  date      = {2009-01-31},
-  abstract  = {Leren door onderzoek},
-  url       = {https://ecbo.nl/onderzoekspublicatie/naar-nieuwe-examineringsvormen-in-het-mbo/},
-  urldate   = {2026-12-28},
-  language  = {nl}
-}
-
 @ONLINE{noauthor_undated-lw,
   title    = {New Vision for Education: Unlocking the Potential of Technology |
               {ICT} in education policy toolkit},
