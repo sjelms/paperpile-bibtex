@@ -81243,6 +81243,11 @@
   pages     = {11--24},
   date      = {2011},
   isbn      = {9789518271256},
+  abstract  = {Nowadays the concept ‘competence’ is used a lot in daily language
+               and refers to for instance an aircraft type license, an approved
+               medical officer, an accredited laboratory, a competent authority,
+               a competent witness, a judge entertaining jurisdiction, a
+               licensed teacher, or a qualified person.},
   chapter   = {1},
   url       = {https://urn.fi/URN:NBN:fi:amk-2011122319168},
   language  = {English}
