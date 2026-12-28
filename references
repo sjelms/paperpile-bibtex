@@ -61501,6 +61501,15 @@
   language  = {en}
 }
 
+@BOOK{Nijhof2008-hm,
+  title     = {Naar 'nieuwe' examineringsvormen in het mbo},
+  author    = {Nijhof, W J},
+  publisher = {Max Goote Kenniscentrum B.V.E},
+  date      = {2008-09-21},
+  pagetotal = {76},
+  isbn      = {9789075743838}
+}
+
 @BOOK{Luckin2016-lp,
   title     = {Intelligence Unleashed: An Argument for {AI} in Education},
   author    = {Luckin, Rosemary and Holmes, Wayne and Griffiths, Mark and
