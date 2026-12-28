@@ -81207,9 +81207,27 @@
 @ARTICLE{Mulder2001-px,
   title        = {Competentieontwikkeling in organisaties: perspectieven en
                   praktijk},
+  shorttitle   = {Competence development in organizations: perspectives and
+                  practice},
   author       = {Mulder, Martinus},
-  journaltitle = {'s-Gravenhage : Elsevier bedrijfsinformatie, 2001. - ISBN
-                  9061559928},
+  journaltitle = {s-Gravenhage},
+  publisher    = {Elsevier},
+  location     = {Amsterdam, Netherlands},
   pages        = {319--339},
-  date         = {2001}
+  date         = {2001-01},
+  abstract     = {The current interest in everything related to competencies is
+                  overwhelming. There is a constant stream of conferences,
+                  symposia, seminars, workshops, and the like. A look at the
+                  titles of such gatherings in recent years reveals the
+                  emergence of an entirely new professional jargon: competency
+                  management; the development of competency systems, models, and
+                  profiles; competency-based feedback using multi-rater
+                  assessments; competency evaluation; competency-based rewards;
+                  competency development and employability; the creation of
+                  "high-potential" programs based on competency gaps; new forms
+                  of learning and training; the link between competency and
+                  performance; and personal development plans. Conference
+                  organizers are doing a thriving business, as the venues for
+                  every event on this subject are packed.},
+  language     = {nl}
 }
