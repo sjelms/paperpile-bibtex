@@ -54535,6 +54535,28 @@
                   Methodology;git-lit}
 }
 
+@ARTICLE{Garrison1995-ua,
+  title        = {Distinctions, Dualisms, and Deweyan Pragmatism: A Response to
+                  David Carr},
+  author       = {Garrison, James W},
+  journaltitle = {Philosophy of Education},
+  volume       = {51},
+  pages        = {49--52},
+  date         = {1995},
+  doi          = {10.47925/1995.049},
+  issn         = {2771-9618},
+  abstract     = {In Democracy and Education John Dewey declared, "At the
+                  present time the conflict of philosophic theories focuses on
+                  discussion of the proper place of vocational factors in
+                  education.” David Carr suggests that it still may, and I
+                  agree. Dewey realized that his claim could "arouse
+                  incredulity” since "there seems to be too great a gap between
+                  the remote and general terms in which philosophic ideas are
+                  formulated and the practical and concrete details of
+                  vocational education."},
+  url          = {http://dx.doi.org/10.47925/1995.049}
+}
+
 @PHDTHESIS{Cuendet2013-tu,
   type        = {phdthesis},
   title       = {Tangible interfaces for learning:Training spatial skills in
