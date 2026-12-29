@@ -36473,11 +36473,26 @@
                (child);git-lit;Knowledge - Skill Acquisition;Skill demand;VET}
 }
 
-@INPROCEEDINGS{Simons2000-bj,
-  title  = {Competentieontwikkeling : van behaviorisme en cognitivisme naar
-            sociaal-constructivisme: epiloog},
-  author = {Simons, P Robert-Jan},
-  date   = {2000}
+@ARTICLE{Simons1999-fv,
+  title        = {Competentieontwikkeling: van behaviorisme en cognitivisme naar
+                  sociaal-constructivisme: epiloog},
+  shorttitle   = {Development of competencies: from behaviorism and cognitivism
+                  towards social constructivism},
+  author       = {Simons, Peter Robert-Jan},
+  journaltitle = {Opleiding en Ontwikkeling},
+  volume       = {12},
+  issue        = {1-2},
+  pages        = {41--46},
+  date         = {1999},
+  abstract     = {At the end of two thematic articles on competence development,
+                  it is good to take a moment to look back and forward. What do
+                  we know about competence development, what are the important
+                  discussion points, and what are the considerations for the
+                  future? In my opinion, two different perspectives can be
+                  distinguished in competence thinking: the
+                  behaviorist/cognitive approach and the desocial-constructivist
+                  approach.},
+  language     = {nl}
 }
 
 @ARTICLE{De_Jong2013-st,
