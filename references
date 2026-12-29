@@ -35028,19 +35028,20 @@
   origtitle  = {De la division du travail social}
 }
 
-@REPORT{Gr-ada2018-ok,
-  type      = {resreport},
-  title     = {Notes on guilds on the eve of the French Revoloution},
-  author    = {Gr'ada, Cormac 'O},
-  publisher = {University College Dublin, UCD School of Economics},
-  location  = {Dublin},
-  date      = {2018},
-  abstract  = {This short paper reviews the economic-historical literature on
-               ancien r'egime French guilds and suggests some paths for future
-               research.},
-  url       = {https://hdl.handle.net/10419/184833},
-  keywords  = {N33; 330; guilds; apprenticeship; economic history; France},
-  language  = {eng}
+@REPORT{O-Grada2018-bj,
+  type        = {resreport},
+  title       = {Notes on guilds on the eve of the French Revoloution},
+  author      = {Ó Gráda, Cormac},
+  publisher   = {University College Dublin, UCD School of Economics},
+  institution = {University College Dublin},
+  location    = {Dublin},
+  date        = {2018},
+  pagetotal   = {26},
+  abstract    = {This short paper reviews the economic-historical literature on
+                 ancien r'egime French guilds and suggests some paths for future
+                 research.},
+  url         = {https://hdl.handle.net/10419/184833},
+  language    = {eng}
 }
 
 @ARTICLE{Hajikazemi2020-ew,
