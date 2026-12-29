@@ -66491,14 +66491,22 @@
                Learning;Future of Work;Book (child);git-lit}
 }
 
-@BOOK{Beynon2024-pp,
-  title     = {Working for ford},
+@BOOK{Beynon1973-om,
+  title     = {Working for Ford},
   author    = {Beynon, Huw},
   publisher = {Routledge},
   location  = {London, England},
-  date      = {2024-11-01},
+  date      = {1973},
   pagetotal = {414},
   isbn      = {9781040227633},
+  abstract  = {Working for Ford (1984) describes just what it is like to work in
+               a car factory, very often in the words of the workers themselves.
+               It also reveals the process by which large-scale industries seek
+               to overcome industrial conflict and the way in which unions,
+               shop-floor workers and shop stewards express their political and
+               economic aspirations. It examines the changes the 1973 oil crisis
+               caused in the British car industry and how they affected the Ford
+               Motor Company.},
   language  = {en}
 }
 
