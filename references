@@ -48151,6 +48151,18 @@
   language     = {en}
 }
 
+@INBOOK{Labaree2010-rt,
+  title     = {How Dewey lost},
+  author    = {Labaree, David F},
+  booktitle = {Pragmatism and Modernities},
+  publisher = {BRILL},
+  pages     = {163--188},
+  date      = {2010-01-01},
+  doi       = {10.1163/9789460913457_011},
+  isbn      = {9789460913457,9789460913440},
+  url       = {http://dx.doi.org/10.1163/9789460913457_011}
+}
+
 @BOOK{Boughton2022-im,
   title     = {A History of Council Housing in 100 Estates},
   author    = {Boughton, John},
