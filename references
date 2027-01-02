@@ -7699,11 +7699,10 @@
 }
 
 @BOOK{Usher2007-bd,
-  title     = {Lifelong learning - signs, discourses, practices},
+  title     = {Lifelong Learning: Signs, Discourses, Practices},
   author    = {Usher, Robin and Edwards, Richard},
   publisher = {Springer},
   location  = {New York, NY},
-  edition   = {2007},
   date      = {2007-01-05},
   pagetotal = {184},
   doi       = {10.1007/1-4020-5579-x},
