@@ -78561,6 +78561,16 @@
   origdate  = {1890}
 }
 
+@BOOK{Fenwick2014-fx,
+  title     = {Reconceptualising Professional Learning},
+  editor    = {Fenwick, Tara and Nerland, Monika},
+  publisher = {Routledge},
+  location  = {London, England},
+  date      = {2014-03-14},
+  pagetotal = {232},
+  isbn      = {9781317802365}
+}
+
 @ONLINE{Historic_Buildings_and_Monuments_Commission_for_England2018-dl,
   title    = {5 Things You Didn’t Know About Prefabs},
   author   = {{Historic Buildings and Monuments Commission for England}},
